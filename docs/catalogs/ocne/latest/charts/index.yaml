@@ -2,10 +2,22 @@ apiVersion: v1
 entries:
   bootstrap-capi:
   - apiVersion: v2
-    appVersion: 1.10.8
-    created: "2026-08-12T10:12:24.641019596Z"
+    appVersion: 1.13.4
+    created: "2026-10-05T14:51:47.869773887Z"
     description: A Helm chart for Kubernetes
-    digest: 8cd95e797e83e22e50226bc7f51eb64a03fdb11c0de42f88eae4616e5472f901
+    digest: 44cb0b15fad575de0cdfc6e8ae7cd6d6213a783a2ee23097f38f02c8ca1ff138
+    icon: icons/capi.svg
+    kubeVersion: '>=1.28.0'
+    name: bootstrap-capi
+    type: application
+    urls:
+    - bootstrap-capi-1.13.4.tgz
+    version: 1.13.4
+  - apiVersion: v2
+    appVersion: 1.10.8
+    created: "2026-10-05T14:51:47.867148804Z"
+    description: A Helm chart for Kubernetes
+    digest: 3b80f20313c5609c2444daea196c2b5cefe3dfa81f2c181d9e228f12cf4e6402
     icon: icons/capi.svg
     kubeVersion: '>= 1.30.0 < 1.34.0'
     name: bootstrap-capi
@@ -15,9 +27,9 @@ entries:
     version: 1.10.8
   - apiVersion: v2
     appVersion: 1.9.9
-    created: "2026-08-12T10:12:24.650298294Z"
+    created: "2026-10-05T14:51:47.877819275Z"
     description: A Helm chart for Cluster API bootstrap providers
-    digest: 4c2b61a6fabd4d72b3d7564106c2db8394339f16ed484d0ac8519be9aaad1d7d
+    digest: 66a205237421cc6457011ba1f33dfe013f66573564116801b8bed3b3b240b229
     icon: icons/capi.svg
     kubeVersion: '>= 1.30.0 < 1.34.0'
     name: bootstrap-capi
@@ -27,9 +39,9 @@ entries:
     version: 1.9.9
   - apiVersion: v2
     appVersion: 1.9.4
-    created: "2026-08-12T10:12:24.648207275Z"
+    created: "2026-10-05T14:51:47.87617781Z"
     description: A Helm chart for Cluster API bootstrap providers
-    digest: 539f056d0f44638e8402349c03385f1fd8e08efb337ea298c0e9df7f252f6e20
+    digest: b9116927aa4c77cc4e8fe296d7f01ae81b850fdcf240ebf46f28529e749a1616
     icon: icons/capi.svg
     kubeVersion: '>= 1.30.0 < 1.33.0'
     name: bootstrap-capi
@@ -39,9 +51,9 @@ entries:
     version: 1.9.4
   - apiVersion: v2
     appVersion: 1.8.12
-    created: "2026-08-12T10:12:24.646004947Z"
+    created: "2026-10-05T14:51:47.87454972Z"
     description: A Helm chart for Cluster API bootstrap providers
-    digest: 16c176e1b4ee64009830bb63ad15b790feefa2a0e5e1444a02b4198fadceaba6
+    digest: 7fb620879313ab2ef2eda146bc372cb5f838aec9222d6eb8944709093adb700b
     icon: icons/capi.svg
     kubeVersion: '>= 1.30.0 < 1.32.0'
     name: bootstrap-capi
@@ -51,9 +63,9 @@ entries:
     version: 1.8.12
   - apiVersion: v2
     appVersion: 1.7.1
-    created: "2026-08-12T10:12:24.643217055Z"
+    created: "2026-10-05T14:51:47.871779232Z"
     description: A Helm chart for Kubernetes
-    digest: 2283deb0f543e1a46f251f631fbe7dd09591f02630969e3575984e98520894c7
+    digest: f77eefe4c641520a21e391f7e83c3f1851d6ce099e231afb05715cab181df785
     icon: icons/capi.svg
     kubeVersion: '>= 1.30.0 < 1.32.0'
     name: bootstrap-capi
@@ -61,6 +73,19 @@ entries:
     urls:
     - bootstrap-capi-1.7.1.tgz
     version: 1.7.1
+  ceph-csi-operator:
+  - apiVersion: v2
+    appVersion: 0.6.0
+    created: "2026-10-05T14:51:47.885523005Z"
+    description: A Helm chart to distribute the project ceph-csi-operator
+    digest: fb03eeadcb595c665de4e3349d9639e2c094c9bf31e0f4d28de5715fc655f031
+    icon: icons/rook-logo.svg
+    kubeVersion: '>= 1.31.0 < 1.26.0'
+    name: ceph-csi-operator
+    type: application
+    urls:
+    - ceph-csi-operator-0.6.0.tgz
+    version: 0.6.0
   cert-manager:
   - annotations:
       artifacthub.io/category: security
@@ -71,9 +96,9 @@ entries:
         url: https://cert-manager.io/public-keys/cert-manager-keyring-2021-09-20-1020CF3C033D4F35BAE1C19E1226061C665DF13E.gpg
     apiVersion: v2
     appVersion: 1.21.0
-    created: "2026-08-12T10:12:24.702932289Z"
+    created: "2026-10-05T14:51:47.931695983Z"
     description: A Helm chart for cert-manager
-    digest: 42ef329fe58fe620ab21a4419478adcae0b50aebaa6d1e4e06dde9b36511587b
+    digest: daa0d909931198873880ce84e4799529b5cb4a5c9a512c20621f41c7398bc8f1
     home: https://cert-manager.io
     icon: icons/cert-manager-icon.svg
     keywords:
@@ -101,9 +126,9 @@ entries:
         url: https://cert-manager.io/public-keys/cert-manager-keyring-2021-09-20-1020CF3C033D4F35BAE1C19E1226061C665DF13E.gpg
     apiVersion: v2
     appVersion: 1.20.2
-    created: "2026-08-12T10:12:24.695569265Z"
+    created: "2026-10-05T14:51:47.925238928Z"
     description: A Helm chart for cert-manager
-    digest: f034b3529fed898a6645c5079bddee80eef11aba867dca7b1cd01360d0749e4d
+    digest: 771ddc4836db2202a97c690c1921e4b4d23cf9f8641bccd13e30943a3a9a6ace
     home: https://cert-manager.io
     icon: icons/cert-manager-icon.svg
     keywords:
@@ -131,9 +156,9 @@ entries:
         url: https://cert-manager.io/public-keys/cert-manager-keyring-2021-09-20-1020CF3C033D4F35BAE1C19E1226061C665DF13E.gpg
     apiVersion: v2
     appVersion: 1.19.6
-    created: "2026-08-12T10:12:24.688399819Z"
+    created: "2026-10-05T14:51:47.919228642Z"
     description: A Helm chart for cert-manager
-    digest: d396b6f7aaae77f887807014f67b1642426e78380dcdfaff29ec23fe3a22062a
+    digest: bc2b58a295c019119b18d21b00b8942ad3b6e7d69a520e80a9e2d76ddb515942
     home: https://cert-manager.io
     icon: icons/cert-manager-icon.svg
     keywords:
@@ -161,9 +186,9 @@ entries:
         url: https://cert-manager.io/public-keys/cert-manager-keyring-2021-09-20-1020CF3C033D4F35BAE1C19E1226061C665DF13E.gpg
     apiVersion: v2
     appVersion: 1.19.4
-    created: "2026-08-12T10:12:24.682073394Z"
+    created: "2026-10-05T14:51:47.912847522Z"
     description: A Helm chart for cert-manager
-    digest: 87ff52304fc94eb54fe8618efaac2327825e55032b22896fab14608ef766ad02
+    digest: 90195768ef63f5dbe312852f3d8901a263f57409e9df1bb927c884e9a3d18927
     home: https://cert-manager.io
     icon: icons/cert-manager-icon.svg
     keywords:
@@ -191,9 +216,9 @@ entries:
         url: https://cert-manager.io/public-keys/cert-manager-keyring-2021-09-20-1020CF3C033D4F35BAE1C19E1226061C665DF13E.gpg
     apiVersion: v2
     appVersion: 1.19.1
-    created: "2026-08-12T10:12:24.674708878Z"
+    created: "2026-10-05T14:51:47.906585959Z"
     description: A Helm chart for cert-manager
-    digest: 5cb9e83d7d48974017d53323fa9a8e3be7dca7d2f022dfa77e2f156de9bd280c
+    digest: e8a285c6e94eae470ad1318aaf7e63a413ab847024c8cc36ea4f5ca1cfceb3ad
     home: https://cert-manager.io
     icon: icons/cert-manager-icon.svg
     keywords:
@@ -221,9 +246,9 @@ entries:
         url: https://cert-manager.io/public-keys/cert-manager-keyring-2021-09-20-1020CF3C033D4F35BAE1C19E1226061C665DF13E.gpg
     apiVersion: v2
     appVersion: 1.17.2
-    created: "2026-08-12T10:12:24.667477285Z"
+    created: "2026-10-05T14:51:47.900889107Z"
     description: A Helm chart for cert-manager
-    digest: 2e974437d3e1b445159158e52ebaf036683e3c5ffc53dafdc1143df567402eeb
+    digest: d3eeb3445e6bac52b52fb2405ee48fe3a38e60e8dfe5a3ba1cff89268cfb8942
     home: https://cert-manager.io
     icon: icons/cert-manager-icon.svg
     keywords:
@@ -251,9 +276,9 @@ entries:
         url: https://cert-manager.io/public-keys/cert-manager-keyring-2021-09-20-1020CF3C033D4F35BAE1C19E1226061C665DF13E.gpg
     apiVersion: v2
     appVersion: 1.16.3
-    created: "2026-08-12T10:12:24.662454522Z"
+    created: "2026-10-05T14:51:47.895331831Z"
     description: A Helm chart for cert-manager
-    digest: 545ef7e69e188a12599a8d85911e532d5001e65c579271a8125a50425fd4d838
+    digest: 216639b361f1f9a92a6efe55a321b18216293f8b8d92b4a2f5ff609482d2956f
     home: https://cert-manager.io
     icon: icons/cert-manager-icon.svg
     keywords:
@@ -280,9 +305,9 @@ entries:
         url: https://cert-manager.io/public-keys/cert-manager-keyring-2021-09-20-1020CF3C033D4F35BAE1C19E1226061C665DF13E.gpg
     apiVersion: v1
     appVersion: 1.14.5
-    created: "2026-08-12T10:12:24.655176902Z"
+    created: "2026-10-05T14:51:47.890336341Z"
     description: A Helm chart for cert-manager
-    digest: 73d47434c11bec6fc6cf0fb04f0961f6840f3aeb16d10c71dfa28ca2c09c200f
+    digest: 5f792ed8ffb69c09fd45eda6df3419db35f86ea6047ae1af9b06fc0a7830580c
     home: https://github.com/cert-manager/cert-manager
     icon: icons/cert-manager-icon.svg
     keywords:
@@ -303,9 +328,9 @@ entries:
     version: 1.14.5
   - apiVersion: v1
     appVersion: 1.9.1
-    created: "2026-08-12T10:12:24.706488226Z"
+    created: "2026-10-05T14:51:47.934646101Z"
     description: A Helm chart for cert-manager
-    digest: 69bc8cabf4e5525c95d068756609cb9bc11a8b03d85c069a49c45aa7fe130fa1
+    digest: 9d3ec979bfd1df726b6e6d1ccf46dbea20c2028792862f26283ff7471035302b
     home: https://github.com/cert-manager/cert-manager
     icon: icons/cert-manager-icon.svg
     keywords:
@@ -327,10 +352,10 @@ entries:
   cert-manager-webhook-oci:
   - apiVersion: v1
     appVersion: 1.1.0
-    created: "2026-08-12T10:12:24.706874009Z"
+    created: "2026-10-05T14:51:47.935052403Z"
     description: Allow cert-manager to solve DNS challenges using Oracle Cloud Infrastructure
       DNS
-    digest: 8b12aeef751ee8fde582c8a88db4e7eb3936538ac540711c985030bd4c9b9823
+    digest: f55566e041885b66abdebf5434f5f204856690b16ceb13c4573a474a56043321
     icon: icons/cert-manager-webhook-oci-icon.svg
     kubeVersion: '>= 1.26.0'
     name: cert-manager-webhook-oci
@@ -339,10 +364,22 @@ entries:
     version: 1.1.0
   control-plane-capi:
   - apiVersion: v2
-    appVersion: 1.10.8
-    created: "2026-08-12T10:12:24.708977541Z"
+    appVersion: 1.13.4
+    created: "2026-10-05T14:51:47.940347232Z"
     description: A Helm chart for Kubernetes
-    digest: 5ce31972733f207c1871b22db8880b2fc589773ec216cb305e57348b19e47a35
+    digest: e17268be2cbd7571c3c7280c8be111a83b5eaebf185113723239ef2f98e0efbb
+    icon: icons/capi.svg
+    kubeVersion: '>=1.28.0'
+    name: control-plane-capi
+    type: application
+    urls:
+    - control-plane-capi-1.13.4.tgz
+    version: 1.13.4
+  - apiVersion: v2
+    appVersion: 1.10.8
+    created: "2026-10-05T14:51:47.937379288Z"
+    description: A Helm chart for Kubernetes
+    digest: dc02a9d7f9b34dc0e84302697a80ba9ade129aa021630c56d1737096871035c5
     icon: icons/capi.svg
     kubeVersion: '>= 1.30.0 < 1.34.0'
     name: control-plane-capi
@@ -352,9 +389,9 @@ entries:
     version: 1.10.8
   - apiVersion: v2
     appVersion: 1.9.9
-    created: "2026-08-12T10:12:24.719024696Z"
+    created: "2026-10-05T14:51:47.949027294Z"
     description: A Helm chart for Cluster API control plane providers
-    digest: 78f99f53cdcfc06608b40dc20e456124734b1b2ac0c68547872efe45cd4dc4fb
+    digest: f49dae043edd8dda95990a5b4324e52b40e566381a83d808bdd544a0c9ca202b
     icon: icons/capi.svg
     kubeVersion: '>= 1.30.0 < 1.34.0'
     name: control-plane-capi
@@ -364,9 +401,9 @@ entries:
     version: 1.9.9
   - apiVersion: v2
     appVersion: 1.9.4
-    created: "2026-08-12T10:12:24.716426377Z"
+    created: "2026-10-05T14:51:47.947044562Z"
     description: A Helm chart for Cluster API control plane providers
-    digest: 585bd1da511f46503eb9c1e9befe16343f6ac7de060c861e03877c22f066f828
+    digest: 5ee1734503ad6fe89e8f35d1e4db3c5d67d12df1d17ce69e3af819665f43b2c2
     icon: icons/capi.svg
     kubeVersion: '>= 1.30.0 < 1.33.0'
     name: control-plane-capi
@@ -376,9 +413,9 @@ entries:
     version: 1.9.4
   - apiVersion: v2
     appVersion: 1.8.12
-    created: "2026-08-12T10:12:24.714360987Z"
+    created: "2026-10-05T14:51:47.94520996Z"
     description: A Helm chart for Cluster API control plane providers
-    digest: ac8203a5f08fff150c473811a056116291ec3383656bc9daae1d46f786c6f296
+    digest: 84ac74f3145a854ad89b8a0a3806449c3a54e542bdcb141358329cdf0e1b47ab
     icon: icons/capi.svg
     kubeVersion: '>= 1.30.0 < 1.32.0'
     name: control-plane-capi
@@ -388,9 +425,9 @@ entries:
     version: 1.8.12
   - apiVersion: v2
     appVersion: 1.7.1
-    created: "2026-08-12T10:12:24.711654611Z"
+    created: "2026-10-05T14:51:47.942092734Z"
     description: A Helm chart for Kubernetes
-    digest: 5fc2a624a29e125f1cd682c954e6f4072bf354e1cc8b1c4383ab1dc67fc32de0
+    digest: 949ae1856eb69db208be227f7577da2609cecec8c251090079671c193d322056
     icon: icons/capi.svg
     kubeVersion: '>= 1.30.0 < 1.32.0'
     name: control-plane-capi
@@ -400,10 +437,22 @@ entries:
     version: 1.7.1
   core-capi:
   - apiVersion: v2
-    appVersion: 1.10.8
-    created: "2026-08-12T10:12:24.721700666Z"
+    appVersion: 1.13.4
+    created: "2026-10-05T14:51:47.957127347Z"
     description: Helm chart for Cluster API core provider
-    digest: 53ec2ea55ebeac1fd496bd8051a911f13e569063b8900d897fb867613e7f25da
+    digest: 30054b5026ffca8459451730ab88dbbb2a6314ceb1ccf70d143849bf13f68cfd
+    icon: icons/capi.svg
+    kubeVersion: '>=1.28.0'
+    name: core-capi
+    type: application
+    urls:
+    - core-capi-1.13.4.tgz
+    version: 1.13.4
+  - apiVersion: v2
+    appVersion: 1.10.8
+    created: "2026-10-05T14:51:47.95243884Z"
+    description: Helm chart for Cluster API core provider
+    digest: b661fd5f0095b3ad6cc58e2d8da11e92b1356120e1fe0f838b5d920558fc59a1
     icon: icons/capi.svg
     kubeVersion: '>= 1.30.0 < 1.34.0'
     name: core-capi
@@ -413,9 +462,9 @@ entries:
     version: 1.10.8
   - apiVersion: v2
     appVersion: 1.9.9
-    created: "2026-08-12T10:12:24.733625635Z"
+    created: "2026-10-05T14:51:47.968233334Z"
     description: Helm chart for Cluster API core provider
-    digest: bdd271ec50985a038d2c4c5196ad36f334cfeef1af7e3328f7e4414004ab617e
+    digest: 99dc1acea06c4f51dd899f028a9f681db0333b2122e17f9dc0e25c412787ffc4
     icon: icons/capi.svg
     kubeVersion: '>= 1.30.0 < 1.34.0'
     name: core-capi
@@ -425,9 +474,9 @@ entries:
     version: 1.9.9
   - apiVersion: v2
     appVersion: 1.9.4
-    created: "2026-08-12T10:12:24.730380298Z"
+    created: "2026-10-05T14:51:47.964877666Z"
     description: Helm chart for Cluster API core provider
-    digest: 090447c7e7a483c963d7ae55cdc6bf685a0942881cf1e0ce6c2b8f12b2b13f90
+    digest: bae43257344924becefa0d896a98b7da96321933eb67fed9cbc6e895be2890a9
     icon: icons/capi.svg
     kubeVersion: '>= 1.30.0 < 1.33.0'
     name: core-capi
@@ -437,9 +486,9 @@ entries:
     version: 1.9.4
   - apiVersion: v2
     appVersion: 1.8.12
-    created: "2026-08-12T10:12:24.726895855Z"
+    created: "2026-10-05T14:51:47.962485956Z"
     description: Helm chart for Cluster API core provider
-    digest: c458a6e1d5f5be3dd1288c4bd30a6f22eb505be8ea5b6333f4fd1f8910aa52fa
+    digest: c5d38930a042e6293a5791521c635ff7e29bc0b54c20ace52237573b7d1b87e0
     icon: icons/capi.svg
     kubeVersion: '>= 1.30.0 < 1.32.0'
     name: core-capi
@@ -449,9 +498,9 @@ entries:
     version: 1.8.12
   - apiVersion: v2
     appVersion: 1.7.1
-    created: "2026-08-12T10:12:24.724431258Z"
+    created: "2026-10-05T14:51:47.959028756Z"
     description: A Helm chart for Kubernetes
-    digest: 4971196c3c69b980c37ce20175962a8375bb2e576919a1617e8df5279c7f3e81
+    digest: 718c419d305d0d410f1d5bc1a8fe3446729fa3dbc6e5eaa377c909bdeb24323e
     icon: icons/capi.svg
     kubeVersion: '>= 1.30.0 < 1.32.0'
     name: core-capi
@@ -464,10 +513,10 @@ entries:
       ocne.oracle.com/mirror: "false"
     apiVersion: v2
     appVersion: 2.0.0
-    created: "2026-08-12T10:12:24.735039969Z"
+    created: "2026-10-05T14:51:47.969434874Z"
     description: CoreDNS is a DNS server that chains plugins and provides Kubernetes
       DNS Services
-    digest: 3db92fd1d52621a43eff8eeceb731944007c251616d690c4a72f567cee679892
+    digest: fadd9e53da213e8f892496831e1573dde64e6560572752fc884901c65e3e8000
     home: https://coredns.io
     icon: icons/CoreDNS_Colour_Icon.svg
     keywords:
@@ -490,9 +539,9 @@ entries:
   csi-driver-nfs:
   - apiVersion: v1
     appVersion: 4.13.4
-    created: "2026-08-12T10:12:24.739932875Z"
+    created: "2026-10-05T14:51:47.973137631Z"
     description: CSI NFS Driver for Kubernetes
-    digest: 07d1c3493579207836dd68285a92b78bafadd69bb7cffd79b0ec5093e7b8aa58
+    digest: 9121baebc8feb1278f4bbcb3597cc8a35ae906ec9b7dece134c22ba058794492
     icon: icons/kubernetes-logo.svg
     kubeVersion: '>= 1.30.0 < 1.36.0'
     name: csi-driver-nfs
@@ -501,9 +550,9 @@ entries:
     version: 4.13.4
   - apiVersion: v1
     appVersion: 4.13.1
-    created: "2026-08-12T10:12:24.738621908Z"
+    created: "2026-10-05T14:51:47.972220982Z"
     description: CSI NFS Driver for Kubernetes
-    digest: dfee5f4d04f2c8e42ed95dccdc0461036286188853e77a8b386332c69e5b945a
+    digest: 61b13d28670f22f03f88487d88e4a83996ac5746bf6e390dae21a0dfcb37fa62
     icon: icons/kubernetes-logo.svg
     kubeVersion: '>= 1.30.0 < 1.34.0'
     name: csi-driver-nfs
@@ -512,9 +561,9 @@ entries:
     version: 4.13.1
   - apiVersion: v1
     appVersion: 4.12.1
-    created: "2026-08-12T10:12:24.737630025Z"
+    created: "2026-10-05T14:51:47.97124528Z"
     description: CSI NFS Driver for Kubernetes
-    digest: ff026389e34c87610b44a9026de174b818fca9eeac2d10f88ac3a1b6cecd7950
+    digest: 361b19356d33927261a57993b45ae89c285d992e77670f8e85faf0f66bdf3a62
     icon: icons/kubernetes-logo.svg
     kubeVersion: '>= 1.30.0 < 1.34.0'
     name: csi-driver-nfs
@@ -523,9 +572,9 @@ entries:
     version: 4.12.1
   - apiVersion: v1
     appVersion: 4.11.0
-    created: "2026-08-12T10:12:24.735992527Z"
+    created: "2026-10-05T14:51:47.970347856Z"
     description: CSI NFS Driver for Kubernetes
-    digest: ac7155002e58167f54055fd6e540fe13b5c8377ff5ab1182f874400ee65651bd
+    digest: d2dd0e03ba459c337c12bfb9855ec866ecfa41689d188097ddbfc17b330ccaff
     icon: icons/kubernetes-logo.svg
     kubeVersion: '>= 1.30.0 < 1.33.0'
     name: csi-driver-nfs
@@ -542,10 +591,10 @@ entries:
           image: ghcr.io/dexidp/dex:v2.44.0
     apiVersion: v2
     appVersion: 2.45.1
-    created: "2026-08-12T10:12:24.744173733Z"
+    created: "2026-10-05T14:51:47.9779315Z"
     description: OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable
       connectors.
-    digest: 4dfe47bc0d345bc7dff80f9caf91d8f550756ef7f5efe9a9f7719bfb7b87d0a0
+    digest: cf37a7623b9a93213fdcf2790e84b727327d67d15d2c450769afae5a619b8864
     home: https://dexidp.io/
     icon: icons/dex-icon.svg
     keywords:
@@ -575,10 +624,10 @@ entries:
           image: ghcr.io/dexidp/dex:v2.44.0
     apiVersion: v2
     appVersion: 2.44.0
-    created: "2026-08-12T10:12:24.743120204Z"
+    created: "2026-10-05T14:51:47.976754706Z"
     description: OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable
       connectors.
-    digest: 7e0b74606dc9a865f64aa55512ba2c1379efd2c2e07fa34bd0b76cabb4f02516
+    digest: 357813d7f1bacb83c29e553659f8309c38f14056c896afdddbf112d98f1b3bf3
     home: https://dexidp.io/
     icon: icons/dex-icon.svg
     keywords:
@@ -601,10 +650,10 @@ entries:
     version: 2.44.0
   - apiVersion: v2
     appVersion: 2.43.1
-    created: "2026-08-12T10:12:24.741886223Z"
+    created: "2026-10-05T14:51:47.97568208Z"
     description: OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable
       connectors.
-    digest: ea0dea5338d0ec9cc22a7041e149dab17d3c47c4ed45c3e2f6e84bfa41820d97
+    digest: bfe74682d5c7bfc5b2ce3278d62e4223f967d648f7d2ac3e16d07a6a180af2f4
     home: https://dexidp.io/
     icon: icons/dex-icon.svg
     keywords:
@@ -627,10 +676,10 @@ entries:
     version: 2.43.1
   - apiVersion: v2
     appVersion: 2.39.1
-    created: "2026-08-12T10:12:24.740913627Z"
+    created: "2026-10-05T14:51:47.974035916Z"
     description: OpenID Connect (OIDC) identity and OAuth 2.0 provider with pluggable
       connectors.
-    digest: dbc77d940d83fad9e24c28011f37a2592ed34a1a4e5cc79583bc2cc59cc4380c
+    digest: 265ce5b2308a1f138d7eec1a8e328ea9e03b32d438b5be9b41785d175f3fb375
     home: https://dexidp.io/
     icon: icons/dex-icon.svg
     keywords:
@@ -654,10 +703,10 @@ entries:
   externalip-webhook:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-08-12T10:12:24.744502206Z"
+    created: "2026-10-05T14:51:47.978340225Z"
     description: A webhook that validates IP addresses assigned to ExternalIP services
       against an allow list
-    digest: 36f4b4cafc6843c2f3b4e04ec30c92076c5a5bd0d1b9279a31ffa75080d13150
+    digest: 40cf8f3414ded799f365b6166589fe7e412058dcfb493164957de9e2e705a129
     icon: icons/kubernetes-logo.svg
     kubeVersion: '>= 1.26.0'
     name: externalip-webhook
@@ -670,9 +719,9 @@ entries:
       ocne.oracle.com/mirror: "false"
     apiVersion: v1
     appVersion: 2.0.0
-    created: "2026-08-12T10:12:24.745181275Z"
+    created: "2026-10-05T14:51:47.978853028Z"
     description: Flannel CNI
-    digest: 8070214a591ed3baefe497f374c951ed9ec4aa4cdae5c73e07e565a55ba28bb3
+    digest: 6b369f43de68e059d994158bcd7b73a67bc281be24388dbd71c721a57dff2f25
     icon: icons/flannel-icon.svg
     keywords:
     - Flannel
@@ -685,9 +734,9 @@ entries:
     version: 2.0.0
   - apiVersion: v1
     appVersion: 0.22.3
-    created: "2026-08-12T10:12:24.744743043Z"
+    created: "2026-10-05T14:51:47.978588597Z"
     description: Install Flannel Network Plugin.
-    digest: 58572f0139c6e8bdae1cc05b87520be0b18269e3abb43477a3e8cdd9422bffaf
+    digest: e352f0b7c09681a2e52cd697b31769380d9832e823efd3a047f6639116b5c768
     icon: icons/flannel-icon.svg
     keywords:
     - Flannel
@@ -699,12 +748,54 @@ entries:
     - flannel-0.22.3.tgz
     version: 0.22.3
   fluent-operator:
+  - annotations:
+      artifacthub.io/changes: |-
+        - kind: added
+          description: "batchSize support for the OpenTelemetry Fluent Bit output (#2015)."
+        - kind: added
+          description: "rawLogKey and raw format support for the Kafka Fluent Bit output (#2000)."
+        - kind: added
+          description: "totalLimitSize (storage total limit) support for the Splunk Fluent Bit output (#2009)."
+        - kind: changed
+          description: "fluentbit."
+        - kind: changed
+          description: "Bumped default Fluent Bit image tag to 5.1."
+        - kind: changed
+          description: "Bumped fluent-operator to v3.10."
+    apiVersion: v2
+    appVersion: 3.10.0
+    created: "2026-10-05T14:51:47.989094945Z"
+    description: Kubernetes operator for Fluent Bit and Fluentd—define collectors,
+      pipelines, and outputs as custom resources.
+    digest: ebf1ace6aa783454a694b9e5748cff2aa1a1b644a945a0380e700f0362a27c5f
+    home: https://github.com/fluent/fluent-operator
+    icon: icons/fluent-operator-icon.svg
+    keywords:
+    - logging
+    - fluent-bit
+    - fluentd
+    - operator
+    kubeVersion: '>= 1.30.0 < 1.36.0'
+    maintainers:
+    - email: dehaocheng@kubesphere.io
+      name: wenchajun
+    - email: marco.franssen@gmail.com
+      name: marcofranssen
+      url: https://marcofranssen.nl
+    - email: joshbaird@gmail.com
+      name: joshuabaird
+    name: fluent-operator
+    sources:
+    - https://github.com/fluent/fluent-operator
+    urls:
+    - fluent-operator-3.10.0.tgz
+    version: 3.10.0
   - apiVersion: v2
     appVersion: 3.6.0
-    created: "2026-08-12T10:12:24.776605329Z"
+    created: "2026-10-05T14:51:48.017118137Z"
     description: Fluent Operator provides great flexibility in building a logging
       layer based on Fluent Bit and Fluentd.
-    digest: e76b69c8d7421eb26ca275586efcc8e890c8bdade6273dca34de765a609df0e8
+    digest: 05fe0ff807d585ccf7071ede05ee0f81030c63bcf9367d64cc1c3f195cd74930
     home: https://www.fluentd.org/
     icon: icons/fluent-operator-icon.svg
     keywords:
@@ -729,10 +820,10 @@ entries:
     version: 3.6.0
   - apiVersion: v2
     appVersion: 3.4.0
-    created: "2026-08-12T10:12:24.765350971Z"
+    created: "2026-10-05T14:51:48.007005797Z"
     description: Fluent Operator provides great flexibility in building a logging
       layer based on Fluent Bit and Fluentd.
-    digest: c661e027dda5f186409b5b01ff3b369af3e0d8a1c9ccbb986971644bee4f401a
+    digest: 8093251ae0148b2928b9f3abaeca65675ba56e0bd1e55132efb460bf52898e87
     home: https://www.fluentd.org/
     icon: icons/fluent-operator-icon.svg
     keywords:
@@ -749,10 +840,10 @@ entries:
     version: 3.4.0
   - apiVersion: v2
     appVersion: 3.2.0
-    created: "2026-08-12T10:12:24.755083246Z"
+    created: "2026-10-05T14:51:47.997940122Z"
     description: Fluent Operator provides great flexibility in building a logging
       layer based on Fluent Bit and Fluentd.
-    digest: 096697a72064f91ee5325fa9a1d8e4dadbd9d1cb0e9b932b133cdbd3bde91245
+    digest: 2ab7531eeb7b813a0fbaa81a81cf0811b31873821115e367afb61a7c20d0d41a
     home: https://www.fluentd.org/
     icon: icons/fluent-operator-icon.svg
     keywords:
@@ -770,12 +861,12 @@ entries:
   fluentd:
   - apiVersion: v1
     appVersion: 1.14.5
-    created: "2026-08-12T10:12:24.777109516Z"
+    created: "2026-10-05T14:51:48.017616242Z"
     deprecated: true
     description: DEPRECATED A Helm chart for Fluentd
-    digest: 2a7a9725fe599d25d655c98fcaaf692f616fc89ff2c049cda03a740efa350e29
+    digest: e660b44bc33241babf20a80f092abf289f6b8dca2f21c3d386d5e172e85d3611
     icon: icons/fluentd-icon.svg
-    kubeVersion: '>= 1.26.0 < 1.34.0'
+    kubeVersion: '>= 1.26.0 < 1.36.0'
     name: fluentd
     urls:
     - fluentd-1.14.5.tgz
@@ -790,15 +881,15 @@ entries:
           url: https://github.com/grafana/grafana
     apiVersion: v2
     appVersion: 10.2.6
-    created: "2026-08-12T10:12:24.78013134Z"
+    created: "2026-10-05T14:51:48.020889205Z"
     description: The leading tool for querying and visualizing time series and metrics.
-    digest: 7ac477b645c6d557248691380abdf2f2553ba02f49396e2a60a6e5d53c9ffbc8
+    digest: 9feb2bb4bb4033e29648295e9894a5a188a9068048422b0ce06c22a561d7795b
     home: https://grafana.com
     icon: icons/grafana-icon.svg
     keywords:
     - monitoring
     - metric
-    kubeVersion: '>= 1.26.0 < 1.34.0'
+    kubeVersion: '>= 1.26.0 < 1.36.0'
     maintainers:
     - email: zanhsieh@gmail.com
       name: zanhsieh
@@ -820,9 +911,9 @@ entries:
     version: 10.2.6
   - apiVersion: v2
     appVersion: 9.2.10
-    created: "2026-08-12T10:12:24.783868152Z"
+    created: "2026-10-05T14:51:48.024484017Z"
     description: The leading tool for querying and visualizing time series and metrics.
-    digest: ecca88f9c2447132c6fd0f2349a83822010f7bddbe45d98180014552cf56213d
+    digest: d70425ca893d998b81e7f41ab9c081bdd2d1f7eebaf986ba17255320328f7114
     home: https://grafana.net
     icon: icons/grafana-icon.svg
     kubeVersion: '>= 1.26.0 < 1.33.0'
@@ -846,9 +937,9 @@ entries:
     version: 9.2.10
   - apiVersion: v2
     appVersion: 7.5.17
-    created: "2026-08-12T10:12:24.78149048Z"
+    created: "2026-10-05T14:51:48.021970146Z"
     description: The leading tool for querying and visualizing time series and metrics.
-    digest: 92669c01cea21cace3a200232a6e42b754490b494af51e3cc4cff041b0cc8ae4
+    digest: bbb5f065ec7cdd746bbaf72da3b8cec169df15d80a12f2597e4b187e0d5e3866
     icon: icons/grafana-icon.svg
     kubeVersion: '>= 1.26.0 < 1.33.0'
     maintainers:
@@ -866,16 +957,16 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.15.1
-    created: "2026-08-12T10:12:24.808488725Z"
+    created: "2026-10-05T14:51:48.048837816Z"
     description: Ingress controller for Kubernetes using NGINX as a reverse proxy
       and load balancer
-    digest: 86da12890a76e0a6ed35a231830645c98c41d21e7f50820d77f681df8f51f0c4
+    digest: 96d79f97c2e3c65fb19e9f6dbc90efc511ebdc0f652ae055697ec4cfcc465101
     home: https://github.com/kubernetes/ingress-nginx
     icon: icons/500px-Nginx_logo.svg.png
     keywords:
     - ingress
     - nginx
-    kubeVersion: '>= 1.30.0 < 1.34.0'
+    kubeVersion: '>= 1.30.0 < 1.36.0'
     maintainers:
     - name: cpanato
     - name: Gacko
@@ -893,11 +984,11 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.14.4
-    created: "2026-08-12T10:12:24.802846347Z"
+    created: "2026-10-05T14:51:48.043710555Z"
     deprecated: true
     description: Ingress controller for Kubernetes using NGINX as a reverse proxy
       and load balancer
-    digest: acac4453b93ae8a95a927711366f7eaeb277929359823fdbd02279c5658fcc45
+    digest: c975f398f3012aecad934496dd19e00f82cada9b4a30ff9df7011a18c7661175
     home: https://github.com/kubernetes/ingress-nginx
     icon: icons/500px-Nginx_logo.svg.png
     keywords:
@@ -921,10 +1012,10 @@ entries:
       artifacthub.io/prerelease: "false"
     apiVersion: v2
     appVersion: 1.14.0
-    created: "2026-08-12T10:12:24.79866861Z"
+    created: "2026-10-05T14:51:48.039513851Z"
     description: Ingress controller for Kubernetes using NGINX as a reverse proxy
       and load balancer
-    digest: 056fb92c19f2fbd458aefeebaadaeaacc81f1a2c10b071edce88fca357b5cb49
+    digest: 4b9485f3759708081bd7a8c07c6b602f3105f927940479273ac6333cc10e89b1
     home: https://github.com/kubernetes/ingress-nginx
     icon: icons/500px-Nginx_logo.svg.png
     keywords:
@@ -944,10 +1035,10 @@ entries:
     version: 1.14.0
   - apiVersion: v2
     appVersion: 1.13.1
-    created: "2026-08-12T10:12:24.794537389Z"
+    created: "2026-10-05T14:51:48.032912002Z"
     description: Ingress controller for Kubernetes using NGINX as a reverse proxy
       and load balancer
-    digest: 206d108cc1512d3cd72f3cacb45d40c9c5d1108d8ec2ba16b3f1800716d33f1d
+    digest: c3163397bf88bf38e442deab612ac60c8004e5eb31b3ba5162292c57f1ff8ef0
     home: https://github.com/kubernetes/ingress-nginx
     icon: icons/500px-Nginx_logo.svg.png
     keywords:
@@ -967,10 +1058,10 @@ entries:
     version: 1.13.1
   - apiVersion: v2
     appVersion: 1.12.5
-    created: "2026-08-12T10:12:24.790594778Z"
+    created: "2026-10-05T14:51:48.030035212Z"
     description: Ingress controller for Kubernetes using NGINX as a reverse proxy
       and load balancer
-    digest: 495e280c96febe466bb4326e4187e560ce9e76ed77b66f79114720a7b8aa7a99
+    digest: 854cd522b1f89deb7b616c87a5fa4b1d6606f5e24133e6e3c34e6de4602cd65c
     home: https://github.com/kubernetes/ingress-nginx
     icon: icons/500px-Nginx_logo.svg.png
     keywords:
@@ -990,10 +1081,10 @@ entries:
     version: 1.12.5
   - apiVersion: v2
     appVersion: 1.12.1
-    created: "2026-08-12T10:12:24.787188984Z"
+    created: "2026-10-05T14:51:48.027134938Z"
     description: Ingress controller for Kubernetes using NGINX as a reverse proxy
       and load balancer
-    digest: 823c7fb790339380bdb6241f8508b5fe321a6f1477c47769b719b9f31d341d7d
+    digest: 42de8041ed68082f456106d00480bdbdd3febe345b35a729610d9b77a7ffbd4b
     home: https://github.com/kubernetes/ingress-nginx
     icon: icons/500px-Nginx_logo.svg.png
     keywords:
@@ -1013,10 +1104,10 @@ entries:
     version: 1.12.1
   - apiVersion: v2
     appVersion: 1.9.6
-    created: "2026-08-12T10:12:24.81150566Z"
+    created: "2026-10-05T14:51:48.051694858Z"
     description: Ingress controller for Kubernetes using NGINX as a reverse proxy
       and load balancer
-    digest: 053fc76afc9f3d9bd2fa5548db8a764e931662ab04e4e15cb070f08f08c2d2e6
+    digest: 55fac5f906305d0e70af6defcf2a0ebc28097e41bb5eedb66c14778015bd9f7a
     home: https://github.com/kubernetes/ingress-nginx
     icon: icons/500px-Nginx_logo.svg.png
     keywords:
@@ -1034,9 +1125,9 @@ entries:
   istio-base:
   - apiVersion: v2
     appVersion: 1.30.3
-    created: "2026-08-12T10:12:24.842695109Z"
+    created: "2026-10-05T14:51:48.087296002Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
-    digest: 17f7268b41243bd847dd4340bcf8758e714e4143937bb7745b82a468a6e66a5d
+    digest: 149b9dc44c7af102ccbefc3374f415c027c9d75d351e47158eb63449cc8bff25
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1049,9 +1140,9 @@ entries:
     version: 1.30.3
   - apiVersion: v2
     appVersion: 1.29.6
-    created: "2026-08-12T10:12:24.839971741Z"
+    created: "2026-10-05T14:51:48.085003382Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
-    digest: dff747220a6733bec2c52014ff212b3d6e847cd3069cce116ac03f13038ea8ef
+    digest: e53d3d933dd7ad741f17749375a802c876470719ea4c489f3cc488a5f89b11e5
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1064,9 +1155,9 @@ entries:
     version: 1.29.6
   - apiVersion: v2
     appVersion: 1.28.10
-    created: "2026-08-12T10:12:24.837548823Z"
+    created: "2026-10-05T14:51:48.079407741Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
-    digest: a182dfcafe9fa52814c29366b358fa719fcceb5e4887597a643b551b9e0941c3
+    digest: deb20d51d898ddf4475fd612f123af8372251fd468cd6de78e9ac51e56f2d14c
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1079,9 +1170,9 @@ entries:
     version: 1.28.10
   - apiVersion: v2
     appVersion: 1.27.9
-    created: "2026-08-12T10:12:24.834726267Z"
+    created: "2026-10-05T14:51:48.077171558Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
-    digest: e550541f2259c411b03461529f6679d580afb807d190c63a1eaf2165e1040150
+    digest: e97d7625a957bdf83c290f8489e337673298c0f193652b14f30288ee1bf9aeea
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1094,9 +1185,9 @@ entries:
     version: 1.27.9
   - apiVersion: v2
     appVersion: 1.26.8
-    created: "2026-08-12T10:12:24.832729958Z"
+    created: "2026-10-05T14:51:48.07372125Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
-    digest: 5f2f1d41ef846c190ef057f043c77c511e58e55ab2af08ec36d8ee75294c8e7c
+    digest: 3349cbcccb9b4d09b9e487356d46a717aeae0aec3cbb7bcd6885c8f0db0e9341
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1109,9 +1200,9 @@ entries:
     version: 1.26.8
   - apiVersion: v2
     appVersion: 1.25.5
-    created: "2026-08-12T10:12:24.829657699Z"
+    created: "2026-10-05T14:51:48.071732586Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
-    digest: 280b165006989fb7332baf9a2f259e58964ced07c327cf280225d3569fadd719
+    digest: 9a49e276b9ccc322c5df758b2a8641b0df3ac103ed55564434920784105047ad
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1124,9 +1215,9 @@ entries:
     version: 1.25.5
   - apiVersion: v2
     appVersion: 1.24.6
-    created: "2026-08-12T10:12:24.827375848Z"
+    created: "2026-10-05T14:51:48.069821118Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
-    digest: bf7e3957298a092d12d43af288925154b5502fcc66dd08d9063a34a407cfd78d
+    digest: b446c9c7dfffcdb48462e5ff618ba3a76ad1100501e5e17cf851580063ce6165
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1139,9 +1230,9 @@ entries:
     version: 1.24.6
   - apiVersion: v2
     appVersion: 1.24.1
-    created: "2026-08-12T10:12:24.824748192Z"
+    created: "2026-10-05T14:51:48.065167987Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
-    digest: 8e56b0d16d2f050f85e6f1481db75dc02ccc3d6b61a261521e6fe3536cb8bb10
+    digest: f56fe3697130aedae40b376c97aa746f26aa9a735f7604b955a5acfdc4d8d483
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1154,9 +1245,9 @@ entries:
     version: 1.24.1
   - apiVersion: v1
     appVersion: 1.22.8
-    created: "2026-08-12T10:12:24.822425203Z"
+    created: "2026-10-05T14:51:48.062670598Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
-    digest: c01a97e134fe076461dcc26187a1ccd74dabff76d7f2981d2223dab7e66eff85
+    digest: 4cb9615f497a274b0a8bfca488d7005e89eeb2b2b136b255d826e75b6774095f
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1169,9 +1260,9 @@ entries:
     version: 1.22.8
   - apiVersion: v1
     appVersion: 1.22.6
-    created: "2026-08-12T10:12:24.82045322Z"
+    created: "2026-10-05T14:51:48.058944046Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
-    digest: 456018a27c99b4594572222ab9ac178c1b2af1f517dfda50bdc2434abc9c4597
+    digest: f8d4536a9cb7c219276a4dba30a1fc2008dbd4ce55767294207472ade1d03c89
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1184,9 +1275,9 @@ entries:
     version: 1.22.6
   - apiVersion: v1
     appVersion: 1.20.8
-    created: "2026-08-12T10:12:24.815899359Z"
+    created: "2026-10-05T14:51:48.056262026Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
-    digest: 0697d63bb4a68f9c53fc2a43297f482651722f0c6e0d1ca8a38a04be7e61ed77
+    digest: bcc3756358e6cda390cff406418fa6806d18176ec5f9f8aa9cf363250322b608
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1199,9 +1290,9 @@ entries:
     version: 1.20.8
   - apiVersion: v1
     appVersion: 1.20.5
-    created: "2026-08-12T10:12:24.814474375Z"
+    created: "2026-10-05T14:51:48.05428311Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
-    digest: 98c6ec85b33aca695d0f26152ac4f0e19da14658ba50f815c501d545d1026635
+    digest: 59f0e629d9fa48c1482a43db11207119ba1dbe60adaab9a028f1b03671d33170
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1214,9 +1305,9 @@ entries:
     version: 1.20.5
   - apiVersion: v1
     appVersion: 1.19.9
-    created: "2026-08-12T10:12:24.812858087Z"
+    created: "2026-10-05T14:51:48.052850591Z"
     description: Helm chart for deploying Istio cluster resources and CRDs
-    digest: ffedc440a16c6a8f9b583b4d2aaabd16851e7c940c19476f7b6bd4340e3a291f
+    digest: 402f0203c17ff263d0fdb426537ede04b71c948eb65de1e832ed2a3c8858e7bf
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1230,9 +1321,9 @@ entries:
   istio-cni:
   - apiVersion: v2
     appVersion: 1.30.3
-    created: "2026-08-12T10:12:24.849562041Z"
+    created: "2026-10-05T14:51:48.093866802Z"
     description: Helm chart for istio-cni components
-    digest: 99b3fc6b67a548def9fe8094cd868cea31d4eb65ec172f7d3163010d4c614cc7
+    digest: 5a355e45578cedd7151b711a00ce4c38211d2a113df8ce1f2451f17da0acbb35
     icon: icons/android-192x192.png
     keywords:
     - istio-cni
@@ -1246,9 +1337,9 @@ entries:
     version: 1.30.3
   - apiVersion: v2
     appVersion: 1.29.6
-    created: "2026-08-12T10:12:24.848431285Z"
+    created: "2026-10-05T14:51:48.092888455Z"
     description: Helm chart for istio-cni components
-    digest: 8ad32aefc18863d4bb48f29f7d2a8039f32f4403d3ac5002176030364140c1f7
+    digest: c0f7cf9b70fb1589cee6efb8e30c0b1c2113e3f18822aa06727866eb499b6c17
     icon: icons/android-192x192.png
     keywords:
     - istio-cni
@@ -1262,9 +1353,9 @@ entries:
     version: 1.29.6
   - apiVersion: v2
     appVersion: 1.28.10
-    created: "2026-08-12T10:12:24.847483617Z"
+    created: "2026-10-05T14:51:48.091916261Z"
     description: Helm chart for istio-cni components
-    digest: ad4a22f14e2eb929a82d8b40d35cdbb62658bdc8aaef849276baedff1a11a991
+    digest: ddb902ba910eaa080781ec9c7cd3b2500303805ad21c40315d00b4ca9cee672b
     icon: icons/android-192x192.png
     keywords:
     - istio-cni
@@ -1278,9 +1369,9 @@ entries:
     version: 1.28.10
   - apiVersion: v2
     appVersion: 1.27.9
-    created: "2026-08-12T10:12:24.846554494Z"
+    created: "2026-10-05T14:51:48.09097329Z"
     description: Helm chart for istio-cni components
-    digest: 7a300f2d3baa76fa167890d03acd5b30fc9d6ce6b1902e90191e16d36d58c2ce
+    digest: e6b3b39ae24505e5e9d0d439578a29b09c2cb194337c04e0f3f8a7c4c5b65028
     icon: icons/android-192x192.png
     keywords:
     - istio-cni
@@ -1294,9 +1385,9 @@ entries:
     version: 1.27.9
   - apiVersion: v2
     appVersion: 1.26.8
-    created: "2026-08-12T10:12:24.845702947Z"
+    created: "2026-10-05T14:51:48.09007748Z"
     description: Helm chart for istio-cni components
-    digest: ee491579f9ff5c32e0237800c21dd2dbac536a1b68e191146cf6685b4f067dfb
+    digest: 13c66a9f206a9c704502787716f5b1c59f4c5e5f11e6a3e6d581248aa6bff9fd
     icon: icons/android-192x192.png
     keywords:
     - istio-cni
@@ -1310,9 +1401,9 @@ entries:
     version: 1.26.8
   - apiVersion: v2
     appVersion: 1.25.5
-    created: "2026-08-12T10:12:24.844863274Z"
+    created: "2026-10-05T14:51:48.08940213Z"
     description: Helm chart for istio-cni components
-    digest: 77702fe0b37cf868ed0b9dc18cd25e17a8229ace000310cce32ff2f9c212caf8
+    digest: 26225bcb7085f2c6b9eb4691e8e552dc06ef5fcddc10ace9f2539887138864a4
     icon: icons/android-192x192.png
     keywords:
     - istio-cni
@@ -1326,9 +1417,9 @@ entries:
     version: 1.25.5
   - apiVersion: v2
     appVersion: 1.24.6
-    created: "2026-08-12T10:12:24.844120715Z"
+    created: "2026-10-05T14:51:48.08869635Z"
     description: Helm chart for istio-cni components
-    digest: 75966627e3dbed80b5c5249b6bf1652285def0c51329393e50171dc3cafcf8f4
+    digest: be1b42afe50f10a1f643533130633bd06e8199557c22a3997800eea8edb9522d
     icon: icons/android-192x192.png
     keywords:
     - istio-cni
@@ -1342,9 +1433,9 @@ entries:
     version: 1.24.6
   - apiVersion: v2
     appVersion: 1.24.1
-    created: "2026-08-12T10:12:24.843402922Z"
+    created: "2026-10-05T14:51:48.08801164Z"
     description: Helm chart for istio-cni components
-    digest: c8a487bc8e1cf802562401355ef301a6814993c5c5d8ac5b44b2c35e959c81af
+    digest: 3a2fb882adea33a3262290556959e9c9750fd8621c6d108e96dc8c2e6195425b
     icon: icons/android-192x192.png
     keywords:
     - istio-cni
@@ -1359,9 +1450,9 @@ entries:
   istio-egress:
   - apiVersion: v2
     appVersion: 1.30.3
-    created: "2026-08-12T10:12:24.864861075Z"
+    created: "2026-10-05T14:51:48.105850385Z"
     description: Helm chart for deploying Istio gateways
-    digest: cba98e6466bbef0fbeb79fd64ddfb247e8bc9c2ec7228e46f1933d7dce19687d
+    digest: 5896b6f53a565206ff1821894af1de2322404478b7279c5a191e19b62c0bec9e
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1376,9 +1467,9 @@ entries:
     version: 1.30.3
   - apiVersion: v2
     appVersion: 1.29.6
-    created: "2026-08-12T10:12:24.863975534Z"
+    created: "2026-10-05T14:51:48.105038183Z"
     description: Helm chart for deploying Istio gateways
-    digest: 51f40c50ad3b4002d03516458e712a7f47ea690158677616f34c78e4d37b9ea4
+    digest: 3485322aebc2b76628edad9dd3de04b3ef906d7952d1f665c45f1d01d106d5ac
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1393,9 +1484,9 @@ entries:
     version: 1.29.6
   - apiVersion: v2
     appVersion: 1.28.10
-    created: "2026-08-12T10:12:24.863137955Z"
+    created: "2026-10-05T14:51:48.104300193Z"
     description: Helm chart for deploying Istio gateways
-    digest: da3831d11d95320bc54b9954ed18d3953a75eb9373deb61152482e2ba9238b1d
+    digest: 06ecacd99c636782e331e48f12e3f3e17b3bbf4166b39890523b6ff24f4d83ef
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1410,9 +1501,9 @@ entries:
     version: 1.28.10
   - apiVersion: v2
     appVersion: 1.27.9
-    created: "2026-08-12T10:12:24.861477654Z"
+    created: "2026-10-05T14:51:48.103535672Z"
     description: Helm chart for deploying Istio gateways
-    digest: 2e6059123c0410b2cc51599ec962fee5ad7858fd47dbfee244f287b18cfba1f7
+    digest: e8d86f24fb87f76ecec0d0016abd0443aa8d7b1e13ec91e247c32a9653e37282
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1427,9 +1518,9 @@ entries:
     version: 1.27.9
   - apiVersion: v2
     appVersion: 1.26.8
-    created: "2026-08-12T10:12:24.860694848Z"
+    created: "2026-10-05T14:51:48.102657274Z"
     description: Helm chart for deploying Istio gateways
-    digest: 1d7dd41a03a425b03e5fd5c4e4e1b55c47f0d22fc2d02eef845c5b3e2d86b707
+    digest: bcb7c73180bc00445a4ad170dc56f809f9fe0cf8fb65447a7e52786bfe3e4e76
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1444,9 +1535,9 @@ entries:
     version: 1.26.8
   - apiVersion: v2
     appVersion: 1.25.5
-    created: "2026-08-12T10:12:24.859959533Z"
+    created: "2026-10-05T14:51:48.101928783Z"
     description: Helm chart for deploying Istio gateways
-    digest: dcb5786d3f04d09a19f45027ebe2a0f4a51fa6dec14bca88fc2b2a2ee59e06d1
+    digest: bbefeaa20e7f5f396eb33b5d0d5acde2a09348c028ccf3cf56906ec5c6c70988
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1461,9 +1552,9 @@ entries:
     version: 1.25.5
   - apiVersion: v2
     appVersion: 1.24.6
-    created: "2026-08-12T10:12:24.859000973Z"
+    created: "2026-10-05T14:51:48.101209618Z"
     description: Helm chart for deploying Istio gateways
-    digest: 5c3556d512ae421fff13f6bb385e94aed39c392ea4d5312f01860354b0b03c6c
+    digest: 905a8a70c28384bbe1c29be772f4c003ce602478fdd77758080c00c5260dccb3
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1478,9 +1569,9 @@ entries:
     version: 1.24.6
   - apiVersion: v2
     appVersion: 1.24.1
-    created: "2026-08-12T10:12:24.857954908Z"
+    created: "2026-10-05T14:51:48.100408086Z"
     description: Helm chart for deploying Istio gateways
-    digest: f2e3e10413e6a1f6e30255a65763aa4eb5f62d791164c3b1ebbfd20b7a42211b
+    digest: 4d8240f88c0c1fa0bf72f8fc8683eaa22115925f92bf6c43fc39fd1598eb6179
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1495,9 +1586,9 @@ entries:
     version: 1.24.1
   - apiVersion: v1
     appVersion: 1.22.8
-    created: "2026-08-12T10:12:24.856945372Z"
+    created: "2026-10-05T14:51:48.099576658Z"
     description: Helm chart for deploying Istio gateways
-    digest: b710de9890575275a7e7b81480aed8bc6824ae072f710adf286aa6cb4807a1ad
+    digest: 31ea9d3a00946760ce1ec7bd92a42d97956b3ff3183e744f9b7dab889b012a12
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1512,9 +1603,9 @@ entries:
     version: 1.22.8
   - apiVersion: v1
     appVersion: 1.22.6
-    created: "2026-08-12T10:12:24.855874821Z"
+    created: "2026-10-05T14:51:48.098715464Z"
     description: Helm chart for deploying Istio gateways
-    digest: 27f75db3ddfce357d5caa26ce6eab17b2ade84ad2015d31deb62135168956ac9
+    digest: 662dc783bb7296fe32abf507bd7f83d2225a093b56a81951924ac3e139ed84cb
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1529,9 +1620,9 @@ entries:
     version: 1.22.6
   - apiVersion: v1
     appVersion: 1.20.8
-    created: "2026-08-12T10:12:24.854723646Z"
+    created: "2026-10-05T14:51:48.097521107Z"
     description: Helm chart for deploying Istio gateways
-    digest: 6a942721f9180573fb30b83777b2785327cbe76b6fca7a135ce99ef1a35e5008
+    digest: aa2449dec99ff31ab9422340868c5d2d6f468fbb717630041f75bddbfbc556dd
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1546,9 +1637,9 @@ entries:
     version: 1.20.8
   - apiVersion: v1
     appVersion: 1.20.5
-    created: "2026-08-12T10:12:24.853377481Z"
+    created: "2026-10-05T14:51:48.096503275Z"
     description: Helm chart for deploying Istio gateways
-    digest: 747b7f8c21069bc4f35e7066646e73c4726369a2d5f2adf6b5e3dc6c7e7aee0c
+    digest: c1bfafc71fdb068a08c72ace26e3c325b46e3be14949fcf8d95e36fbca2fa6ac
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1563,9 +1654,9 @@ entries:
     version: 1.20.5
   - apiVersion: v1
     appVersion: 1.19.9
-    created: "2026-08-12T10:12:24.852029063Z"
+    created: "2026-10-05T14:51:48.094739959Z"
     description: Helm chart for deploying Istio gateways
-    digest: 5fefc2e5e857ca154a65d2192512fa7b6d7bdff86d0a34ce1e2fd35943dd4a33
+    digest: 9d4931d88590d7aabf45eb9b9301372f83148adefaaa08ab5311508f206de5d7
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1581,9 +1672,9 @@ entries:
   istio-gateway:
   - apiVersion: v2
     appVersion: 1.30.3
-    created: "2026-08-12T10:12:24.873938851Z"
+    created: "2026-10-05T14:51:48.113749115Z"
     description: Helm chart for deploying Istio gateways
-    digest: 60a8b5e331f02790adef07f6d44b30236efb4a0becf66b470bcf0d51c5325f42
+    digest: 074b927a7cbe09174e7d7fcc1f144f3d0afee26b5aed883a53ddfdb0d2d5b722
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1598,9 +1689,9 @@ entries:
     version: 1.30.3
   - apiVersion: v2
     appVersion: 1.29.6
-    created: "2026-08-12T10:12:24.873002915Z"
+    created: "2026-10-05T14:51:48.112963634Z"
     description: Helm chart for deploying Istio gateways
-    digest: b65ee1097371f8c20cec84f4dce0c72e97a1390a8b073df7a3952ad099efb225
+    digest: d39cf953c700fad2126763ebfaea53f5d4a685dd996125335c0a94f8c888cee1
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1615,9 +1706,9 @@ entries:
     version: 1.29.6
   - apiVersion: v2
     appVersion: 1.28.10
-    created: "2026-08-12T10:12:24.871237044Z"
+    created: "2026-10-05T14:51:48.112221506Z"
     description: Helm chart for deploying Istio gateways
-    digest: b84a0fb95603f61b665e8c57efeeb0667d45f9a76a958431914a8094987467f2
+    digest: 366dbc258d46899d855aac760012f8b90ff9ebbf1eb2c451a1567567b70f9a83
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1632,9 +1723,9 @@ entries:
     version: 1.28.10
   - apiVersion: v2
     appVersion: 1.27.9
-    created: "2026-08-12T10:12:24.870269588Z"
+    created: "2026-10-05T14:51:48.111486952Z"
     description: Helm chart for deploying Istio gateways
-    digest: 0efcb0c65f77cb0e81b77e4a0f191b5f2911a7764167cd7ea9747d8cd88cdcdb
+    digest: 448471cb6670cefe3e58eb8257b644cd6dad7a5951c65e19a33952334485cf40
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1649,9 +1740,9 @@ entries:
     version: 1.27.9
   - apiVersion: v2
     appVersion: 1.26.8
-    created: "2026-08-12T10:12:24.869378096Z"
+    created: "2026-10-05T14:51:48.110751305Z"
     description: Helm chart for deploying Istio gateways
-    digest: 699a861efd81c9bed510769c2e22877c74281999f5e8afe554e227bbb4b004b1
+    digest: 161497a0bb8c9b05f2e6682f153d00fbf94943fb9189d93a4f6beab59bdd3465
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1666,9 +1757,9 @@ entries:
     version: 1.26.8
   - apiVersion: v2
     appVersion: 1.25.5
-    created: "2026-08-12T10:12:24.868663821Z"
+    created: "2026-10-05T14:51:48.110047109Z"
     description: Helm chart for deploying Istio gateways
-    digest: ce4491343ce8465db6a815827e841b004313c7bad20acccc4a9e5852a5e90277
+    digest: 604bef9a0a9133dea3821d469b750d8a96f29ea63903f36da587c408ae4d24d0
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1683,9 +1774,9 @@ entries:
     version: 1.25.5
   - apiVersion: v2
     appVersion: 1.24.6
-    created: "2026-08-12T10:12:24.867965356Z"
+    created: "2026-10-05T14:51:48.109394049Z"
     description: Helm chart for deploying Istio gateways
-    digest: f135b75dcefa22cc75e235bb9bb425a235c79351c1309a8e99e411a80841c9f9
+    digest: b5300f8cccea8a55b73cfcf3043ecf0a494a3a524a359093e7a59cfd62867c53
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1700,9 +1791,9 @@ entries:
     version: 1.24.6
   - apiVersion: v2
     appVersion: 1.24.1
-    created: "2026-08-12T10:12:24.867209802Z"
+    created: "2026-10-05T14:51:48.108717075Z"
     description: Helm chart for deploying Istio gateways
-    digest: 78ddd4a4a030f4d5db1acf834d87356ffb882539c3e3484914c28fc138d42272
+    digest: 0ef414751063743a9afb9f57147159bdc5f241b46120128525f8bfbdc6a42a4f
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1717,9 +1808,9 @@ entries:
     version: 1.24.1
   - apiVersion: v2
     appVersion: 1.22.8
-    created: "2026-08-12T10:12:24.866187932Z"
+    created: "2026-10-05T14:51:48.108033829Z"
     description: Helm chart for deploying Istio gateways
-    digest: e759eab127d213ee4a7a2245bfb2bb431f268189dfcbb9da25fa387e7c35bf39
+    digest: 449e7c219f2dfd8d1cc00560e7f1784600275462a3190b656a7d08c81630a81b
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1734,9 +1825,9 @@ entries:
     version: 1.22.8
   - apiVersion: v2
     appVersion: 1.22.6
-    created: "2026-08-12T10:12:24.865566574Z"
+    created: "2026-10-05T14:51:48.107405325Z"
     description: Helm chart for deploying Istio gateways
-    digest: 50cbaa8031796dd0f4f906fba769c932ebd1186ba609425aaad959958a7c7673
+    digest: 6b473fc6ed03cc9198ddf7413db072e524db33f7f3e71363dda9d04791314ce6
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1752,9 +1843,9 @@ entries:
   istio-ingress:
   - apiVersion: v2
     appVersion: 1.30.3
-    created: "2026-08-12T10:12:24.887075752Z"
+    created: "2026-10-05T14:51:48.125431676Z"
     description: Helm chart for deploying Istio gateways
-    digest: 150a7b3a8f5775d0a969004939e00ab58cb5d36e97cac421b509719c0b5cc263
+    digest: 1ce07c89fb0d07dacde3f6d8262ec871d900fdb5caba57cd7f0b9b1798c7c526
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1769,9 +1860,9 @@ entries:
     version: 1.30.3
   - apiVersion: v2
     appVersion: 1.29.6
-    created: "2026-08-12T10:12:24.886206933Z"
+    created: "2026-10-05T14:51:48.12447459Z"
     description: Helm chart for deploying Istio gateways
-    digest: 77ec43fbddcda9c86d69775eab30f95310e82828158327d30d2b4d1a821d395a
+    digest: abfb01c3f717e43f18f50ac0b17de4323e3046eeb318ac1fdd332eb63d42e09a
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1786,9 +1877,9 @@ entries:
     version: 1.29.6
   - apiVersion: v2
     appVersion: 1.28.10
-    created: "2026-08-12T10:12:24.88512515Z"
+    created: "2026-10-05T14:51:48.123660425Z"
     description: Helm chart for deploying Istio gateways
-    digest: 34ee797896fc202f1546beb066ff07f39b5af43252ec011ba448a9f6d78446e2
+    digest: dc1db69467824e2f1c30a328393511e91fb22810375b5057a1ecf7c3b83aadda
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1803,9 +1894,9 @@ entries:
     version: 1.28.10
   - apiVersion: v2
     appVersion: 1.27.9
-    created: "2026-08-12T10:12:24.884000084Z"
+    created: "2026-10-05T14:51:48.122886005Z"
     description: Helm chart for deploying Istio gateways
-    digest: 827ad5b406df6e6769806d67bad7e1115cb9631a44893e9344f74db8de840a60
+    digest: efe0722c64f8ef8b179c30fb92bef8dbf59d0b07588ff3bd04b86d17cc67b8c5
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1820,9 +1911,9 @@ entries:
     version: 1.27.9
   - apiVersion: v2
     appVersion: 1.26.8
-    created: "2026-08-12T10:12:24.882267757Z"
+    created: "2026-10-05T14:51:48.122207347Z"
     description: Helm chart for deploying Istio gateways
-    digest: dca2c48bd95ccbc2b91a7cef0a74dfa9e0a432fe422caddea53a16b32342dcd1
+    digest: e349cf38b9f5852cde800bbf8fd3445755c8358729852304d6810f93e9525a11
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1837,9 +1928,9 @@ entries:
     version: 1.26.8
   - apiVersion: v2
     appVersion: 1.25.5
-    created: "2026-08-12T10:12:24.881569733Z"
+    created: "2026-10-05T14:51:48.121530323Z"
     description: Helm chart for deploying Istio gateways
-    digest: ae8908496cd83ac0aff3e8680a2f457c682cd4b3a5753062fe65bb41baaa881c
+    digest: fd18c5b13e8730ca27b2dbda67881e3fd8b9012e46fe7082320937e1cf5fd176
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1854,9 +1945,9 @@ entries:
     version: 1.25.5
   - apiVersion: v2
     appVersion: 1.24.6
-    created: "2026-08-12T10:12:24.88064127Z"
+    created: "2026-10-05T14:51:48.12082815Z"
     description: Helm chart for deploying Istio gateways
-    digest: a87fa0af71897e9d4b2bae99db17d1824017a9f3d9f517594174f6e4ec829479
+    digest: 52ad7ab4fc2386b31ec813d3b7490d23a2d475f416416094afef49e24ee78387
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1871,9 +1962,9 @@ entries:
     version: 1.24.6
   - apiVersion: v2
     appVersion: 1.24.1
-    created: "2026-08-12T10:12:24.879577211Z"
+    created: "2026-10-05T14:51:48.119856556Z"
     description: Helm chart for deploying Istio gateways
-    digest: 06473466133f37ce9e6149359f90a644f68fc42ce5a2cb572abc21972c945326
+    digest: 145f5764267b94b7c4b6f90393aae8b2bddb0e6d1eff6689733bfc3ce771069d
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1888,9 +1979,9 @@ entries:
     version: 1.24.1
   - apiVersion: v1
     appVersion: 1.22.8
-    created: "2026-08-12T10:12:24.878746725Z"
+    created: "2026-10-05T14:51:48.118828585Z"
     description: Helm chart for deploying Istio gateways
-    digest: 7fbf0b17ba609540b914a7144dbcc20a280cfb4dddbb3d33c3b5e5e96d1172e4
+    digest: 153fa997e4e415c4dde276709c8425261e689ac76a44081e91d43fff4ac76e9e
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1905,9 +1996,9 @@ entries:
     version: 1.22.8
   - apiVersion: v1
     appVersion: 1.22.6
-    created: "2026-08-12T10:12:24.877926499Z"
+    created: "2026-10-05T14:51:48.117905824Z"
     description: Helm chart for deploying Istio gateways
-    digest: 6499e4119aac9fcaae6ec1382dc789b2220f24298dd2cc4cbcce61754285a3c4
+    digest: 55af606884beaefd9cf9a99c075f9dff262ecbb5d55ddb8ab904173068472dd4
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1922,9 +2013,9 @@ entries:
     version: 1.22.6
   - apiVersion: v1
     appVersion: 1.20.8
-    created: "2026-08-12T10:12:24.876955366Z"
+    created: "2026-10-05T14:51:48.116943758Z"
     description: Helm chart for deploying Istio gateways
-    digest: 27b5862be34543f1086e77b3e8cca05ddb801cdbd3fc5b10b3a12dcee9afc969
+    digest: 5ad17a15d72fcad1f1984290f116a502caf3daeb9984745e10487a516e2be512
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1939,9 +2030,9 @@ entries:
     version: 1.20.8
   - apiVersion: v1
     appVersion: 1.20.5
-    created: "2026-08-12T10:12:24.87595116Z"
+    created: "2026-10-05T14:51:48.115351296Z"
     description: Helm chart for deploying Istio gateways
-    digest: be97bc77f0b89de1b42f911d8cc7537e5fe6559329813c57cd06d9f59bbb46e3
+    digest: 901b75712dbefb1bcef8c95ac48fcb14c519bd51f5a5188f993c858d07709071
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1956,9 +2047,9 @@ entries:
     version: 1.20.5
   - apiVersion: v1
     appVersion: 1.19.9
-    created: "2026-08-12T10:12:24.875022799Z"
+    created: "2026-10-05T14:51:48.114568179Z"
     description: Helm chart for deploying Istio gateways
-    digest: 62d31c479ae7ba577885442d42b7cf36388d1543852be444b00b250a00e47360
+    digest: b378b07e877688229e1802e0dbb1eaccb0e68999a2993dffbddf377dfce12ae0
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -1974,9 +2065,9 @@ entries:
   istio-ztunnel:
   - apiVersion: v2
     appVersion: 1.30.3
-    created: "2026-08-12T10:12:24.892134051Z"
+    created: "2026-10-05T14:51:48.131583651Z"
     description: Helm chart for istio ztunnel components
-    digest: fedf7916df3f587d216a7255813fdb879b31d49bf4b6512e4a8fcf970dc30c7c
+    digest: 7e04ef41c3f57c8b793530bdb6748516dfaa0e158e3960026a9474bf1963cace
     icon: icons/android-192x192.png
     keywords:
     - istio-ztunnel
@@ -1990,9 +2081,9 @@ entries:
     version: 1.30.3
   - apiVersion: v2
     appVersion: 1.29.6
-    created: "2026-08-12T10:12:24.89134281Z"
+    created: "2026-10-05T14:51:48.130838848Z"
     description: Helm chart for istio ztunnel components
-    digest: 82ada15f5b9a35f5d164d9ae25d7bc27539b5e90caa6bcd5b13327008a78c528
+    digest: 82a96e36808f6b833222f0a23eeab7004a02267c3fd279a546749aa9d783079c
     icon: icons/android-192x192.png
     keywords:
     - istio-ztunnel
@@ -2006,9 +2097,9 @@ entries:
     version: 1.29.6
   - apiVersion: v2
     appVersion: 1.28.10
-    created: "2026-08-12T10:12:24.890575223Z"
+    created: "2026-10-05T14:51:48.130064619Z"
     description: Helm chart for istio ztunnel components
-    digest: 0e7c4c3f50e9dd18d4115de34e484d6f12f624ddc7e5c1e4eb5d7a13bb139d76
+    digest: 30f13d24bbc39412e2abfa5eb5101819e655f069efefdcdcf6f06df3a2d82894
     icon: icons/android-192x192.png
     keywords:
     - istio-ztunnel
@@ -2022,9 +2113,9 @@ entries:
     version: 1.28.10
   - apiVersion: v2
     appVersion: 1.27.9
-    created: "2026-08-12T10:12:24.88991457Z"
+    created: "2026-10-05T14:51:48.129268198Z"
     description: Helm chart for istio ztunnel components
-    digest: 97c77c5b14d7571403095a1ebf454ddeb81d79e2f2963e54908f37445b02fed1
+    digest: 440ac4d023d604970db45a5e7a613b0b13b20ea79dcae74cf59b71b41113e2ad
     icon: icons/android-192x192.png
     keywords:
     - istio-ztunnel
@@ -2038,9 +2129,9 @@ entries:
     version: 1.27.9
   - apiVersion: v2
     appVersion: 1.26.8
-    created: "2026-08-12T10:12:24.889343847Z"
+    created: "2026-10-05T14:51:48.128488518Z"
     description: Helm chart for istio ztunnel components
-    digest: 48570022c1e64b293e507b175a788e960eb981304bb43614f112a7722973256d
+    digest: ebf6adf726a6056f84a3f8b58ac1b4052f6d9501eb787f7be297789295d6b893
     icon: icons/android-192x192.png
     keywords:
     - istio-ztunnel
@@ -2054,9 +2145,9 @@ entries:
     version: 1.26.8
   - apiVersion: v2
     appVersion: 1.25.5
-    created: "2026-08-12T10:12:24.888689063Z"
+    created: "2026-10-05T14:51:48.126918608Z"
     description: Helm chart for istio ztunnel components
-    digest: 790d360364000f92375751b91fdef04d1ab6fb336c2fd95ab3a95d5ac758d330
+    digest: 058527323f8f659f52c83c89d047ea26d31b504cb775ada325420dbfc8a6af30
     icon: icons/android-192x192.png
     keywords:
     - istio-ztunnel
@@ -2070,9 +2161,9 @@ entries:
     version: 1.25.5
   - apiVersion: v2
     appVersion: 1.24.6
-    created: "2026-08-12T10:12:24.888101197Z"
+    created: "2026-10-05T14:51:48.126374386Z"
     description: Helm chart for istio ztunnel components
-    digest: e4661280e06055a67b0bbf0ea1218024880b7584a0f650caa06034e5e28876bb
+    digest: 6237d00c1a4a1db6960bb14ed0dadc3373ba9998ffd962a5bd04ad5d10a78a5a
     icon: icons/android-192x192.png
     keywords:
     - istio-ztunnel
@@ -2086,9 +2177,9 @@ entries:
     version: 1.24.6
   - apiVersion: v2
     appVersion: 1.24.1
-    created: "2026-08-12T10:12:24.887635364Z"
+    created: "2026-10-05T14:51:48.125919241Z"
     description: Helm chart for istio ztunnel components
-    digest: 4156b899ac0d2fb91df8c16da7efee7d54c6e0227e1564520b314087c3cccdb3
+    digest: 0208a2f542ff05f0c5b5c720042985eac35fa3c212a85e1c7e1de14cdb153536
     icon: icons/android-192x192.png
     keywords:
     - istio-ztunnel
@@ -2103,9 +2194,9 @@ entries:
   istiod:
   - apiVersion: v2
     appVersion: 1.30.3
-    created: "2026-08-12T10:12:24.920573752Z"
+    created: "2026-10-05T14:51:48.156483938Z"
     description: Helm chart for istio control plane
-    digest: bf127246c64f927350bb0455db9e3e1a2e76e4d3c05e88c3e1e5b1a7bf7bc70d
+    digest: 51ff97fa6e582470b9f2e433445418098ab0f587b0e401c97230eb3c01df50ce
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -2120,9 +2211,9 @@ entries:
     version: 1.30.3
   - apiVersion: v2
     appVersion: 1.29.6
-    created: "2026-08-12T10:12:24.918284877Z"
+    created: "2026-10-05T14:51:48.154468262Z"
     description: Helm chart for istio control plane
-    digest: dca25a9efaac31e416ba679c2c15b27936b24c6135282cef87424ed7042a0a1d
+    digest: fa69dd5129cba7daef48a53a12e9874bd34886e70136520499a2d6c078e63394
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -2137,9 +2228,9 @@ entries:
     version: 1.29.6
   - apiVersion: v2
     appVersion: 1.28.10
-    created: "2026-08-12T10:12:24.91468138Z"
+    created: "2026-10-05T14:51:48.152240454Z"
     description: Helm chart for istio control plane
-    digest: 01988544c74d13787412a52a6430ba0bbaa8afaa08f2a030b9ea31a93690b33a
+    digest: ed0a4b49c97712bd8e7b3fb62b3e601f49bda8caa3dd4596060ab03fcf6b295c
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -2154,9 +2245,9 @@ entries:
     version: 1.28.10
   - apiVersion: v2
     appVersion: 1.27.9
-    created: "2026-08-12T10:12:24.912740827Z"
+    created: "2026-10-05T14:51:48.149964545Z"
     description: Helm chart for istio control plane
-    digest: 1229c2b2c7bcc9e21944883d1cdd79b0d78c4b61393e72f1916cd56fbb0e8ce9
+    digest: de601e6e5cf1766aef6ec483815126b9d5b842ca71a990397c93fbda40256299
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -2171,9 +2262,9 @@ entries:
     version: 1.27.9
   - apiVersion: v2
     appVersion: 1.26.8
-    created: "2026-08-12T10:12:24.910172133Z"
+    created: "2026-10-05T14:51:48.14739076Z"
     description: Helm chart for istio control plane
-    digest: 7ff71eb00b749f855b4bb024276b635799dd1b65ed2380fc90bc866aa9b2d5ce
+    digest: 6a53bea9da60b7fc654c2695b9548b0749305b15cf375d833484f9386e9fd22e
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -2188,9 +2279,9 @@ entries:
     version: 1.26.8
   - apiVersion: v2
     appVersion: 1.25.5
-    created: "2026-08-12T10:12:24.908390661Z"
+    created: "2026-10-05T14:51:48.145718006Z"
     description: Helm chart for istio control plane
-    digest: e11ae314a1cc78f0c532d085168c58a6d13365f19ffe5efba28e5639bd343ef1
+    digest: cc0c426b6a0c0ee545c25a5e63100b7df88f9fc9332bc2e9a085a5cb53c069a3
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -2205,9 +2296,9 @@ entries:
     version: 1.25.5
   - apiVersion: v2
     appVersion: 1.24.6
-    created: "2026-08-12T10:12:24.906526754Z"
+    created: "2026-10-05T14:51:48.144050091Z"
     description: Helm chart for istio control plane
-    digest: 1b34dbb4aa2b67eef1d4276d685323c0d22ff1599e1d96e0fc7300ab743f5a8f
+    digest: f65e238c030dc618826ac1f5ff89ddfc2ea7847b4647889c6788e244aa45ae3f
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -2222,9 +2313,9 @@ entries:
     version: 1.24.6
   - apiVersion: v2
     appVersion: 1.24.1
-    created: "2026-08-12T10:12:24.904357097Z"
+    created: "2026-10-05T14:51:48.142511611Z"
     description: Helm chart for istio control plane
-    digest: 591c3bd42123722b74577b06a784e2b1228994583a387774b54fe46c6cfb34c9
+    digest: d513101799443e1df0ddd63c1566494e2e4522ac164f00fc04c856aeec05c74f
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -2239,9 +2330,9 @@ entries:
     version: 1.24.1
   - apiVersion: v1
     appVersion: 1.22.8
-    created: "2026-08-12T10:12:24.902381628Z"
+    created: "2026-10-05T14:51:48.140917275Z"
     description: Helm chart for istio control plane
-    digest: 84f24eacf7c705fa30313a8b9cf36bca0b8974d2b4a1ea1b836912b757e667e4
+    digest: fef048a056b8fdb9b925c9716eab602cc6f4b2f57e7d6d438443714a6ba757aa
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -2256,9 +2347,9 @@ entries:
     version: 1.22.8
   - apiVersion: v1
     appVersion: 1.22.6
-    created: "2026-08-12T10:12:24.899814105Z"
+    created: "2026-10-05T14:51:48.139441033Z"
     description: Helm chart for istio control plane
-    digest: 915acdb18cb21b027d6ee5ebe6ba0e7bf9484ed8db87daced055cae7bdced6d5
+    digest: a8733ef03056e9fa43d3719ec1e69a65e17ad07df3b5d9894111de0c005e1789
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -2273,9 +2364,9 @@ entries:
     version: 1.22.6
   - apiVersion: v1
     appVersion: 1.20.8
-    created: "2026-08-12T10:12:24.898011655Z"
+    created: "2026-10-05T14:51:48.136739096Z"
     description: Helm chart for istio control plane
-    digest: b86acca4c8ea83ddfc947e0ce21d0053575551f99c102212c81c045af93a1a66
+    digest: 87b84a290a7d6d0d149753ccc5c7fa0ac3c5920cd3e4da71a6071f18a6f7040e
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -2290,9 +2381,9 @@ entries:
     version: 1.20.8
   - apiVersion: v1
     appVersion: 1.20.5
-    created: "2026-08-12T10:12:24.896202582Z"
+    created: "2026-10-05T14:51:48.134923881Z"
     description: Helm chart for istio control plane
-    digest: a142051d499541bb2d3f43925095e9f66ea48cff4734d48c612825b52c361340
+    digest: 7e4457d5e18b7c93738e354fb31d731833b70ac922753e7e52ab079fb4f2652e
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -2307,9 +2398,9 @@ entries:
     version: 1.20.5
   - apiVersion: v1
     appVersion: 1.19.9
-    created: "2026-08-12T10:12:24.894524247Z"
+    created: "2026-10-05T14:51:48.133243241Z"
     description: Helm chart for istio control plane
-    digest: b9bace2c2da0772e276ff8af2e192a729713e36ad3f713081fe6000c3dfe7db9
+    digest: 6c5cd67371abd6db5a29d72ce30588873f7661f0e7fc8245aedba3acb341309e
     icon: icons/android-192x192.png
     keywords:
     - istio
@@ -2325,11 +2416,11 @@ entries:
   keycloak:
   - apiVersion: v2
     appVersion: 21.1.2
-    created: "2026-08-12T10:12:24.922237349Z"
+    created: "2026-10-05T14:51:48.158073455Z"
     deprecated: true
     description: Keycloak.X - Open Source Identity and Access Management for Modern
       Applications and Services
-    digest: 360c652d8ea4c9d6401f41c6460da3929dcb6b06665ee5d9ff84b3758366be15
+    digest: b24ea660126ac9560d201941b3d49cfd6d7f44ce9739976289f6495fef8b4216
     home: https://www.keycloak.org/
     icon: icons/keycloak_logo.svg
     keywords:
@@ -2342,7 +2433,7 @@ entries:
     - ldap
     - keycloakx
     - quarkus
-    kubeVersion: '>= 1.26.0 < 1.34.0'
+    kubeVersion: '>= 1.26.0 < 1.36.0'
     maintainers:
     - email: thomas.darimont+github@gmail.com
       name: thomasdarimont
@@ -2366,7 +2457,7 @@ entries:
       artifacthub.io/operator: "true"
     apiVersion: v2
     appVersion: 0.92.1
-    created: "2026-08-12T10:12:25.058236607Z"
+    created: "2026-10-05T14:51:48.290038248Z"
     dependencies:
     - condition: crds.enabled
       name: crds
@@ -2388,7 +2479,7 @@ entries:
       and Prometheus rules combined with documentation and scripts to provide easy
       to operate end-to-end Kubernetes cluster monitoring with Prometheus using the
       Prometheus Operator.
-    digest: cfa3158edab2322075bc5fac59bd5ff389538063b7b51147db8045689e902623
+    digest: b07f08b74da391af9ad348f36f5a22294006fb81b7bc53eb0ce9832ecc57be58
     home: https://github.com/prometheus-operator/kube-prometheus
     icon: icons/prometheus-logo.svg
     keywords:
@@ -2438,7 +2529,7 @@ entries:
       artifacthub.io/operator: "true"
     apiVersion: v2
     appVersion: 0.89.0
-    created: "2026-08-12T10:12:25.016573453Z"
+    created: "2026-10-05T14:51:48.252560593Z"
     dependencies:
     - condition: crds.enabled
       name: crds
@@ -2460,7 +2551,7 @@ entries:
       and Prometheus rules combined with documentation and scripts to provide easy
       to operate end-to-end Kubernetes cluster monitoring with Prometheus using the
       Prometheus Operator.
-    digest: 9debd7abbca3d80cc3037480d549497a8c75993b0f764f94ef20117b4cbe5719
+    digest: 4c898c9865dc49133491dc2c50effd22faa48b84429460fd07d6ce5f85521357
     home: https://github.com/prometheus-operator/kube-prometheus
     icon: icons/prometheus-logo.svg
     keywords:
@@ -2510,7 +2601,7 @@ entries:
       artifacthub.io/operator: "true"
     apiVersion: v2
     appVersion: 0.85.0
-    created: "2026-08-12T10:12:24.982293639Z"
+    created: "2026-10-05T14:51:48.217146614Z"
     dependencies:
     - condition: crds.enabled
       name: crds
@@ -2532,7 +2623,7 @@ entries:
       and Prometheus rules combined with documentation and scripts to provide easy
       to operate end-to-end Kubernetes cluster monitoring with Prometheus using the
       Prometheus Operator.
-    digest: e7a183732687575349eda5438bf88a489f23ea25989863ffe04d3692c7ac53ad
+    digest: b8613356a927661f41f8ea270908cc37f162609c90c10487ca8639a5d19a6367
     home: https://github.com/prometheus-operator/kube-prometheus
     icon: icons/prometheus-logo.svg
     keywords:
@@ -2583,7 +2674,7 @@ entries:
       artifacthub.io/operator: "true"
     apiVersion: v2
     appVersion: 0.63.0
-    created: "2026-08-12T10:12:24.945135603Z"
+    created: "2026-10-05T14:51:48.179807922Z"
     dependencies:
     - condition: kubeStateMetrics.enabled
       name: kube-state-metrics
@@ -2601,7 +2692,7 @@ entries:
       and Prometheus rules combined with documentation and scripts to provide easy
       to operate end-to-end Kubernetes cluster monitoring with Prometheus using the
       Prometheus Operator.
-    digest: c6418e956d0e1c9ded22bcc01c0dee2a8c942489242b33413ff363a03c4b45f2
+    digest: 7134c32afe79cbbdd3445b6f86de02d6e7d37584bafed793f1e414140005ae59
     home: https://github.com/prometheus-operator/kube-prometheus
     icon: icons/prometheus-logo.svg
     keywords:
@@ -2637,9 +2728,9 @@ entries:
       ocne.oracle.com/mirror: "false"
     apiVersion: v2
     appVersion: 2.0.0
-    created: "2026-08-12T10:12:25.058713783Z"
+    created: "2026-10-05T14:51:48.290521204Z"
     description: The kube-proxy addon
-    digest: 175292e05ae4615e8d955a69fdc9c7d978de4737a5262229fb01014d4aecec63
+    digest: 41823c353b7563701098f9b289876ad259631e771357410ae66a7816a88f4cae
     icon: icons/kubernetes-logo.svg
     kubeVersion: '>= 1.26.0'
     name: kube-proxy
@@ -2655,9 +2746,9 @@ entries:
           url: https://github.com/prometheus-community/helm-charts
     apiVersion: v2
     appVersion: 2.19.1
-    created: "2026-08-12T10:12:25.062742809Z"
+    created: "2026-10-05T14:51:48.294460571Z"
     description: Install kube-state-metrics to generate and expose cluster-level metrics
-    digest: 338cb5ede0ec00739836e232842d631b706b899ae77cd05b6a34f5dbbb90df27
+    digest: c98decc2b4e4807faef5133065c0f3b633fe9b76c6a9d08f018e912400cedbbf
     home: https://github.com/kubernetes/kube-state-metrics/
     icon: icons/kube-state-metrics-icon.svg
     keywords:
@@ -2693,9 +2784,9 @@ entries:
           url: https://github.com/prometheus-community/helm-charts
     apiVersion: v2
     appVersion: 2.18.0
-    created: "2026-08-12T10:12:25.061433494Z"
+    created: "2026-10-05T14:51:48.293123333Z"
     description: Install kube-state-metrics to generate and expose cluster-level metrics
-    digest: e532fce5b084395238ddec89ae81a738229d93543ea306797c61eb698e8999a4
+    digest: 5e5298055c2a22354f3ace535f42414702cc9f69623116128353900fb9e15d68
     home: https://github.com/kubernetes/kube-state-metrics/
     icon: icons/kube-state-metrics-icon.svg
     keywords:
@@ -2728,9 +2819,9 @@ entries:
           url: https://github.com/prometheus-community/helm-charts
     apiVersion: v2
     appVersion: 2.17.0
-    created: "2026-08-12T10:12:25.06009286Z"
+    created: "2026-10-05T14:51:48.291812186Z"
     description: Install kube-state-metrics to generate and expose cluster-level metrics
-    digest: 126b90eed8aaef33bfff4cab81395b909f5c244d263e3b8dca901a630c41b6f9
+    digest: 6540a5e3382bf4a851954de0beb74c68395e04eb236ba1f88cd44cfd6cc1ae63
     home: https://github.com/kubernetes/kube-state-metrics/
     icon: icons/kube-state-metrics-icon.svg
     keywords:
@@ -2758,9 +2849,9 @@ entries:
     version: 2.17.0
   - apiVersion: v2
     appVersion: 2.8.2
-    created: "2026-08-12T10:12:25.063692972Z"
+    created: "2026-10-05T14:51:48.295405674Z"
     description: Install kube-state-metrics to generate and expose cluster-level metrics
-    digest: 4973b2473b6cc154a0fd5b9d2832e1cee8ae02660ed736beae5093c8cb455ae8
+    digest: c7103f4ac290ed5fccaf8d9e75135e6bd18bc2eaae979550ca83103905fd7f06
     home: https://github.com/kubernetes/kube-state-metrics/
     icon: icons/kube-state-metrics-icon.svg
     keywords:
@@ -2786,9 +2877,9 @@ entries:
   kubernetes-gateway-api-crds:
   - apiVersion: v2
     appVersion: 1.6.1
-    created: "2026-08-12T10:12:25.082554726Z"
+    created: "2026-10-05T14:51:48.313650569Z"
     description: Kubernetes Gateway API
-    digest: 29966f76d3df951989659747145df5c6446811fad9c4c192daba795e39ec9723
+    digest: e2b4ebd0698a9487340fb57c0173139c501f5d2b187d9ccb182a8b869956002c
     icon: icons/android-192x192.png
     keywords:
     - Kubernetes Gateway API
@@ -2802,9 +2893,9 @@ entries:
     version: 1.6.1
   - apiVersion: v2
     appVersion: 1.5.1
-    created: "2026-08-12T10:12:25.077915252Z"
+    created: "2026-10-05T14:51:48.308504734Z"
     description: Kubernetes Gateway API
-    digest: c5ec4b9b9d23aa87505793ffad68547db93fc13250a041aa324087177cbc97ed
+    digest: 3a81a2fa5a1b85b5cb52ef53531ec73006c606032cfe5cc9746720d5ac92c503
     icon: icons/android-192x192.png
     keywords:
     - Kubernetes Gateway API
@@ -2818,9 +2909,9 @@ entries:
     version: 1.5.1
   - apiVersion: v1
     appVersion: 1.4.0
-    created: "2026-08-12T10:12:25.072427408Z"
+    created: "2026-10-05T14:51:48.304751601Z"
     description: Kubernetes Gateway API
-    digest: 2ee910f3d01315b2905936c10f43aa7da233b697a11e50b7485e0d852512a3fb
+    digest: ab4d778bb0268a9dd0ae76addcecd9ce75e78931711e97b212835979725943bb
     icon: icons/android-192x192.png
     keywords:
     - Kubernetes Gateway API
@@ -2833,9 +2924,9 @@ entries:
     version: 1.4.0
   - apiVersion: v1
     appVersion: 1.3.0
-    created: "2026-08-12T10:12:25.069282349Z"
+    created: "2026-10-05T14:51:48.302239314Z"
     description: Kubernetes Gateway API
-    digest: 83eba896c28e6ebe357ba8845789389b5ea28c147ff5406c3b1b954c5ca52f88
+    digest: 97949e2c819db2a26a30d98c2d95d3aeae396b4eab3802b21bfea299c120847c
     icon: icons/android-192x192.png
     keywords:
     - Kubernetes Gateway API
@@ -2848,9 +2939,9 @@ entries:
     version: 1.3.0
   - apiVersion: v1
     appVersion: 1.2.1
-    created: "2026-08-12T10:12:25.066174882Z"
+    created: "2026-10-05T14:51:48.297957667Z"
     description: Kubernetes Gateway API
-    digest: f462fa4803ff15e3731813374a29aefbd3ecec61d7b4b19a006747e159163df4
+    digest: e0fbe77a16f0ffb4086658c04271281557df50accdc3ae7505469c69d2367618
     icon: icons/android-192x192.png
     keywords:
     - Kubernetes Gateway API
@@ -2864,10 +2955,10 @@ entries:
   kubevirt:
   - apiVersion: v2
     appVersion: 1.8.4
-    created: "2026-08-12T10:12:25.105856237Z"
+    created: "2026-10-05T14:51:48.334346857Z"
     description: 'KubeVirt enables the management of traditional virtual machines
       as pods in a Kubernetes cluster. '
-    digest: e5fa2711adce22642e42aa0fcf6405eda2808f78d09ae848d16efd8c069bb075
+    digest: 733fedf6cf74e88f2e989cd162949c1d2e1988bbc59da0808947598877ea7794
     icon: icons/KubeVirt_icon.png
     kubeVersion: '>= 1.32.0 < 1.36.0'
     name: kubevirt
@@ -2877,10 +2968,10 @@ entries:
     version: 1.8.4
   - apiVersion: v2
     appVersion: 1.7.4
-    created: "2026-08-12T10:12:25.103963776Z"
+    created: "2026-10-05T14:51:48.332442163Z"
     description: 'KubeVirt enables the management of traditional virtual machines
       as pods in a Kubernetes cluster. '
-    digest: 93b66fcd1a47bbe0e2234da1cf550b93247ba4627b81fc11e532046a06cc2c4f
+    digest: cac719d8e56f6159966474db4f335034e9a9b81325916948b465a0819ed8f29e
     icon: icons/KubeVirt_icon.png
     kubeVersion: '>= 1.32.0 < 1.35.0'
     name: kubevirt
@@ -2890,10 +2981,10 @@ entries:
     version: 1.7.4
   - apiVersion: v2
     appVersion: 1.6.6
-    created: "2026-08-12T10:12:25.101915748Z"
+    created: "2026-10-05T14:51:48.328936269Z"
     description: 'KubeVirt enables the management of traditional virtual machines
       as pods in a Kubernetes cluster. '
-    digest: 8d279849f005b4cdae149ef47f6dae0802fbbb619e62eb7f66f4d507b1bfca6c
+    digest: 587dd7c45981fd64ab381c6fe00b9ef5e7d58cc66a81df24fc349eb2f52ead77
     icon: icons/KubeVirt_icon.png
     kubeVersion: '>= 1.31.0 < 1.34.0'
     name: kubevirt
@@ -2903,10 +2994,10 @@ entries:
     version: 1.6.6
   - apiVersion: v2
     appVersion: 1.5.2
-    created: "2026-08-12T10:12:25.098768476Z"
+    created: "2026-10-05T14:51:48.327165239Z"
     description: 'KubeVirt enables the management of traditional virtual machines
       as pods in a Kubernetes cluster. '
-    digest: d2fa05956a74a299c73b0d6ed85202375551a37f1fe2ac1c2a36875be03b1d46
+    digest: 02870491dc24c5cbb0002c31dbb0a5a11f36e7cbaf7249fe0e5752c442d37ad6
     icon: icons/KubeVirt_icon.png
     kubeVersion: '>= 1.30.0 < 1.34.0'
     name: kubevirt
@@ -2916,10 +3007,10 @@ entries:
     version: 1.5.2
   - apiVersion: v2
     appVersion: 1.4.1
-    created: "2026-08-12T10:12:25.097352499Z"
+    created: "2026-10-05T14:51:48.325534223Z"
     description: 'KubeVirt enables the management of traditional virtual machines
       as pods in a Kubernetes cluster. '
-    digest: 675dd38db67021adf9702491e7f0d3c8bc791a86b48bf9e3daabb654bc48245b
+    digest: 88b4edeb1da771183b8344fd80071208cc95bc76779cab627bb225e00ff03b0f
     icon: icons/KubeVirt_icon.png
     kubeVersion: '>= 1.29.0 < 1.32.0'
     name: kubevirt
@@ -2929,10 +3020,10 @@ entries:
     version: 1.4.1
   - apiVersion: v2
     appVersion: 1.3.1
-    created: "2026-08-12T10:12:25.096066188Z"
+    created: "2026-10-05T14:51:48.324044285Z"
     description: 'KubeVirt enables the management of traditional virtual machines
       as pods in a Kubernetes cluster. '
-    digest: 2d677d1bb44291aeed728148089bd5c7e2f2aee27423639abdd412672206cdd7
+    digest: ea0f4bb99e058e72c10355276fc5c7f50dea961b4365988fb4403b655159594e
     icon: icons/KubeVirt_icon.png
     kubeVersion: '>= 1.28.0 < 1.31.0'
     name: kubevirt
@@ -2942,10 +3033,10 @@ entries:
     version: 1.3.1
   - apiVersion: v2
     appVersion: 1.2.2
-    created: "2026-08-12T10:12:25.092802835Z"
+    created: "2026-10-05T14:51:48.321259992Z"
     description: 'KubeVirt enables the management of traditional virtual machines
       as pods in a Kubernetes cluster. '
-    digest: 26e30ff4f2b4a271284792fc4c3448c20f836cf10c513fa1cf76710ba25406b4
+    digest: 44503df0bf3d6be6917aa9139c5b0bd92a82a684ae943912dfcbce60b8ce8cf6
     icon: icons/KubeVirt_icon.png
     kubeVersion: '>= 1.28.0 < 1.30.0'
     name: kubevirt
@@ -2955,10 +3046,10 @@ entries:
     version: 1.2.2
   - apiVersion: v2
     appVersion: 1.1.1
-    created: "2026-08-12T10:12:25.090324823Z"
+    created: "2026-10-05T14:51:48.319492968Z"
     description: 'KubeVirt enables the management of traditional virtual machines
       as pods in a Kubernetes cluster. '
-    digest: eea1aada2b0cafefa700b902173755b82fbdadd204649956ee74bb2aa6fe7196
+    digest: 611b048ae017e5a1f87ff7d878b807e48c7eb7d648dd2e38e70b7b57563c53ad
     icon: icons/KubeVirt_icon.png
     kubeVersion: '>= 1.29.0 < 1.33.0'
     name: kubevirt
@@ -2968,10 +3059,10 @@ entries:
     version: 1.1.1
   - apiVersion: v2
     appVersion: 1.0.1
-    created: "2026-08-12T10:12:25.088314778Z"
+    created: "2026-10-05T14:51:48.318224631Z"
     description: 'KubeVirt enables the management of traditional virtual machines
       as pods in a Kubernetes cluster. '
-    digest: 8f7a201d5eb90f67243358f722508e1f1ae67c16a727b725841048d95704000c
+    digest: 06abfa280bce44b7ae4588b9bf7ec0b8cc3dd6a06eb29fa2d33feff04efb7111
     icon: icons/KubeVirt_icon.png
     kubeVersion: <= 1.30.0
     name: kubevirt
@@ -2981,10 +3072,10 @@ entries:
     version: 1.0.1
   - apiVersion: v2
     appVersion: 0.59.0
-    created: "2026-08-12T10:12:25.086340461Z"
+    created: "2026-10-05T14:51:48.3169758Z"
     description: 'KubeVirt enables the management of traditional virtual machines
       as pods in a Kubernetes cluster. '
-    digest: 0e657242961d5b5de6337733e36a4d1e1917bf8e9759d5106b4921cb7c0cb3ab
+    digest: 578b0ab4f323bb5cf0bd456b4b94edb6a42bc7d366976e2340f80002626d2101
     icon: icons/KubeVirt_icon.png
     kubeVersion: <= 1.29.0
     name: kubevirt
@@ -2994,10 +3085,10 @@ entries:
     version: 0.59.0
   - apiVersion: v2
     appVersion: 0.58.0
-    created: "2026-08-12T10:12:25.084199749Z"
+    created: "2026-10-05T14:51:48.314829107Z"
     description: 'KubeVirt enables the management of traditional virtual machines
       as pods in a Kubernetes cluster. '
-    digest: eca2e4c53af0a7b63588125c83ffa40c9c9a51f8a7ad39b696460b80ef1d3aff
+    digest: 7653b07d80eb1041f25ffe4a1c3139eddc1970085347656215aa372dc9d4e250
     icon: icons/KubeVirt_icon.png
     kubeVersion: <= 1.28.0
     name: kubevirt
@@ -3008,7 +3099,7 @@ entries:
   metallb:
   - apiVersion: v2
     appVersion: 0.16.1
-    created: "2026-08-12T10:12:25.126972379Z"
+    created: "2026-10-05T14:51:48.348408894Z"
     dependencies:
     - condition: crds.enabled
       name: crds
@@ -3020,7 +3111,7 @@ entries:
       version: 0.0.25
     description: A network load-balancer implementation for Kubernetes using standard
       routing protocols
-    digest: 605278336265f80cdb68d79243a1593ac35bc9ffae6cb11f18cc2497682ab580
+    digest: 81022bb107188ce7cdbcd8492f672e8d7db581cbf9e1723458cbafd945168e23
     home: https://metallb.universe.tf
     icon: icons/metallb-blue.svg
     kubeVersion: '>= 1.29.0 < 1.36.0'
@@ -3033,7 +3124,7 @@ entries:
     version: 0.16.1
   - apiVersion: v2
     appVersion: 0.15.3
-    created: "2026-08-12T10:12:25.120184297Z"
+    created: "2026-10-05T14:51:48.344490799Z"
     dependencies:
     - condition: crds.enabled
       name: crds
@@ -3045,7 +3136,7 @@ entries:
       version: 0.0.21
     description: A network load-balancer implementation for Kubernetes using standard
       routing protocols
-    digest: 02e69d0537988a0947a51c67eb2378ed39941f8a203f788f06618eae93c6ae3b
+    digest: ecf78374e5d95acf33444c5618f4b5f3afdf026ac724f090e7cd4c7c5da51631
     home: https://metallb.universe.tf
     icon: icons/metallb-blue.svg
     kubeVersion: '>= 1.30.0 < 1.34.0'
@@ -3058,7 +3149,7 @@ entries:
     version: 0.15.3
   - apiVersion: v2
     appVersion: 0.15.2
-    created: "2026-08-12T10:12:25.114588467Z"
+    created: "2026-10-05T14:51:48.339531807Z"
     dependencies:
     - condition: crds.enabled
       name: crds
@@ -3070,7 +3161,7 @@ entries:
       version: 0.0.20
     description: A network load-balancer implementation for Kubernetes using standard
       routing protocols
-    digest: e719f0d74b387de18e3a5cbaf8bd840283cc5ef2006f59e7b6aa3bcc6833e9dc
+    digest: 907cf5442c74acbe3e53ac18d572ab282321899c8d95d9d83223d3bce6749f35
     home: https://metallb.universe.tf
     icon: icons/metallb-blue.svg
     kubeVersion: '> 1.29.0 < 1.34.0'
@@ -3083,7 +3174,7 @@ entries:
     version: 0.15.2
   - apiVersion: v2
     appVersion: 0.13.10
-    created: "2026-08-12T10:12:25.109861176Z"
+    created: "2026-10-05T14:51:48.336801887Z"
     dependencies:
     - condition: crds.enabled
       name: crds
@@ -3091,7 +3182,7 @@ entries:
       version: 0.13.10
     description: A network load-balancer implementation for Kubernetes using standard
       routing protocols
-    digest: 9504673e34bcb6cb9ca3843881b296ed4e6a8ce899441337c4986c21752943eb
+    digest: bfd926bc025d76a4f4195c63e1a6c431626bd703bf85c6805c98780d6eb95c1e
     home: https://metallb.universe.tf
     icon: icons/metallb-blue.svg
     kubeVersion: '>= 1.26.0 < 1.32.0'
@@ -3104,10 +3195,10 @@ entries:
     version: 0.13.10
   - apiVersion: v2
     appVersion: 0.12.1
-    created: "2026-08-12T10:12:25.10676483Z"
+    created: "2026-10-05T14:51:48.335359449Z"
     description: A network load-balancer implementation for Kubernetes using standard
       routing protocols
-    digest: be784fd059b388acd936ed896b98b568633ba91bc561bc81eb20b3e67fc6f795
+    digest: e52fcb7715d8c132c123d4ac82ed584792a3c98b4ea793ed4f28e0d37b5de69a
     home: https://metallb.universe.tf
     icon: icons/metallb-blue.svg
     kubeVersion: <= 1.31.0
@@ -3121,8 +3212,8 @@ entries:
   multus:
   - apiVersion: v2
     appVersion: 4.3.0
-    created: "2026-08-12T10:12:25.127756728Z"
-    digest: 7de5a969ec861ad63b8108667327469a6e547fd1ebdea53c0a6e6ff8077dacaa
+    created: "2026-10-05T14:51:48.349029021Z"
+    digest: 2b9905e3a62698985a9073264ee4baf5bd5e77e6a00949e382d82ae1d3199780
     icon: icons/Multus.png
     kubeVersion: '>= 1.30.0 < 1.36.0'
     name: multus
@@ -3134,8 +3225,8 @@ entries:
     version: 4.3.0
   - apiVersion: v2
     appVersion: 4.2.1
-    created: "2026-08-12T10:12:25.12756253Z"
-    digest: f78abe039fe83c8a0e88b29d5d3bd1e3b8f0282d1c04f926bdec2ec699364325
+    created: "2026-10-05T14:51:48.348822249Z"
+    digest: 3f5bd79787f6006bb41f91c6462e6650752b704a18b5a147d4c00b66a5429d08
     icon: icons/Multus.png
     kubeVersion: '>= 1.30.0 < 1.34.0'
     name: multus
@@ -3147,8 +3238,8 @@ entries:
     version: 4.2.1
   - apiVersion: v2
     appVersion: 4.0.2
-    created: "2026-08-12T10:12:25.12735222Z"
-    digest: 609031811ae376bedd9173af3c342b755fcaff3148e1b35268b4756f75a26c49
+    created: "2026-10-05T14:51:48.348624163Z"
+    digest: 09fafaf3413e53b714d5c977eee047731bd5095cc0ee2961f34e1c6cefd6fe29
     icon: icons/Multus.png
     kubeVersion: '>= 1.26.0 < 1.32.0'
     name: multus
@@ -3161,6 +3252,54 @@ entries:
   oauth2-proxy:
   - annotations:
       artifacthub.io/changes: |
+        - kind: added
+          description: Add alpha-config.source and alpha-config.name helpers for centralized alpha config resolution
+          links:
+            - name: GitHub PR
+              url: https://github.com/oauth2-proxy/manifests/pull/405
+        - kind: added
+          description: Add deprecation guards for invalid alphaConfig combinations
+          links:
+            - name: GitHub PR
+              url: https://github.com/oauth2-proxy/manifests/pull/405
+    apiVersion: v2
+    appVersion: 7.15.4
+    created: "2026-10-05T14:51:48.359775476Z"
+    dependencies:
+    - condition: redis-ha.enabled
+      name: redis-ha
+      repository: https://dandydeveloper.github.io/charts
+      version: 4.35.10
+    description: A reverse proxy that provides authentication with Google, Github
+      or other providers
+    digest: 85388f3c3db2db1d4ccfb5c94ed4c6ec5db92fec51b744c8c3465059157c1d17
+    home: https://oauth2-proxy.github.io/oauth2-proxy/
+    icon: icons/OAuth2_Proxy_horizontal.svg
+    keywords:
+    - kubernetes
+    - oauth
+    - oauth2
+    - authentication
+    - google
+    - github
+    - redis
+    kubeVersion: '>= 1.30.0 < 1.36.0'
+    maintainers:
+    - email: pierluigi.lenoci@gmail.com
+      name: pierluigilenoci
+    - email: jan@larwig.com
+      name: tuunit
+    - email: joel.speed@hotmail.co.uk
+      name: JoelSpeed
+    name: oauth2-proxy
+    sources:
+    - https://github.com/oauth2-proxy/oauth2-proxy
+    - https://github.com/oauth2-proxy/manifests
+    urls:
+    - oauth2-proxy-7.15.4.tgz
+    version: 7.15.4
+  - annotations:
+      artifacthub.io/changes: |
         - kind: changed
           description: Updated Oauth2-Proxy image to v7.14.2
           links:
@@ -3168,10 +3307,10 @@ entries:
               url: https://github.com/oauth2-proxy/manifests/pull/390
     apiVersion: v2
     appVersion: 7.14.3
-    created: "2026-08-12T10:12:25.130976768Z"
+    created: "2026-10-05T14:51:48.352558059Z"
     description: A reverse proxy that provides authentication with Google, Github
       or other providers
-    digest: ee95fc05bfc7a995e4b21bbc7a33a2cd4eae1cab38ccea46e0c483b32e17ffbb
+    digest: 562c07b39021ba1c6e7ff06fdf96271e9c94652e61c25be801b1d35453924cbc
     home: https://oauth2-proxy.github.io/oauth2-proxy/
     icon: icons/OAuth2_Proxy_horizontal.svg
     keywords:
@@ -3206,10 +3345,10 @@ entries:
               url: https://github.com/oauth2-proxy/manifests/pull/364
     apiVersion: v2
     appVersion: 7.12.0
-    created: "2026-08-12T10:12:25.129440993Z"
+    created: "2026-10-05T14:51:48.350857502Z"
     description: A reverse proxy that provides authentication with Google, Github
       or other providers
-    digest: 317ccb8877948aae63c7ca21af6be0c77ae51067115b2b814b9685756c1e8ed9
+    digest: 23bf2080373a9ace789120be453189326b552c18a1dfc10deb0bd31898c7667a
     home: https://oauth2-proxy.github.io/oauth2-proxy/
     icon: icons/OAuth2_Proxy_horizontal.svg
     keywords:
@@ -3244,10 +3383,10 @@ entries:
               url: https://github.com/oauth2-proxy/manifests/pull/256
     apiVersion: v2
     appVersion: 7.8.0
-    created: "2026-08-12T10:12:25.132404898Z"
+    created: "2026-10-05T14:51:48.361354954Z"
     description: A reverse proxy that provides authentication with Google, Github
       or other providers
-    digest: f6f7f9fd63e1addce4a0ba3cb8d1daf382b60429a62088b83fc8a4377ab04275
+    digest: 7eed4545b3f9a9ad39084b1c44a39688a4952e831c7901d97ca2ab9e4326d641
     home: https://oauth2-proxy.github.io/oauth2-proxy/
     icon: icons/OAuth2_Proxy_horizontal.svg
     keywords:
@@ -3278,10 +3417,22 @@ entries:
     version: 7.8.0
   oci-capi:
   - apiVersion: v2
-    appVersion: 0.21.0
-    created: "2026-08-12T10:12:25.155944089Z"
+    appVersion: 0.24.1
+    created: "2026-10-05T14:51:48.387678131Z"
     description: Helm chart for Cluster API Provider OCI
-    digest: 35601b34789cab7dad4770849a1022e008acf63d7aba9dbfde311d52f69cfc15
+    digest: 59261abfb0ce280fd82087cd9a9373a5ce2d40482c43fd00465bc052a874595f
+    icon: icons/capi.svg
+    kubeVersion: '>=1.28.0'
+    name: oci-capi
+    type: application
+    urls:
+    - oci-capi-0.24.1.tgz
+    version: 0.24.1
+  - apiVersion: v2
+    appVersion: 0.21.0
+    created: "2026-10-05T14:51:48.382777089Z"
+    description: Helm chart for Cluster API Provider OCI
+    digest: 2bc48b46f7cebc18c2e77074bc615a35f092ebf13bf787e3a670a79345c4731e
     icon: icons/capi.svg
     kubeVersion: '>= 1.30.0 < 1.34.0'
     name: oci-capi
@@ -3291,9 +3442,9 @@ entries:
     version: 0.21.0
   - apiVersion: v2
     appVersion: 0.19.0
-    created: "2026-08-12T10:12:25.151274929Z"
+    created: "2026-10-05T14:51:48.379317894Z"
     description: Helm chart for Cluster API Provider OCI
-    digest: 370a0de20872e630b22365c3f9bf961a9011de4af0f1b894574f3bc2ecd6b5a9
+    digest: bef9778952d7e08af36ec99ffae660d07f487238b238f4a80d8a0d61b6ac2a3f
     icon: icons/oci-capi-logo.svg
     kubeVersion: '>= 1.30.0 < 1.34.0'
     name: oci-capi
@@ -3303,9 +3454,9 @@ entries:
     version: 0.19.0
   - apiVersion: v2
     appVersion: 0.17.0
-    created: "2026-08-12T10:12:25.146716108Z"
+    created: "2026-10-05T14:51:48.374809579Z"
     description: Helm chart for Cluster API Provider OCI
-    digest: 44b229d6d6a8cfede43bd505ebced7acb22e88ee10be31e04e95e2941fe3b880
+    digest: e26d2486714868153b1edb22ec02889ed65fc3f0f09beb7bc072b516099904a1
     icon: icons/oci-capi-logo.svg
     kubeVersion: '>= 1.30.0 < 1.33.0'
     name: oci-capi
@@ -3315,9 +3466,9 @@ entries:
     version: 0.17.0
   - apiVersion: v2
     appVersion: 0.16.0
-    created: "2026-08-12T10:12:25.141877645Z"
+    created: "2026-10-05T14:51:48.370346758Z"
     description: Helm chart for Cluster API Provider OCI
-    digest: c1d5a6355010f1df3b5313305c39e946952ef60830d05b70c3a2195c736e1083
+    digest: 3fc15492b48029b3fec5f7ab8de7d5fedebd09487ba55fe1b299d3bc6b6230d9
     icon: icons/oci-capi-logo.svg
     kubeVersion: '>= 1.30.0 < 1.33.0'
     name: oci-capi
@@ -3327,9 +3478,9 @@ entries:
     version: 0.16.0
   - apiVersion: v2
     appVersion: 0.15.0
-    created: "2026-08-12T10:12:25.137345004Z"
+    created: "2026-10-05T14:51:48.365813475Z"
     description: Helm chart for Cluster API Provider OCI
-    digest: 942891b4bd6845a39b7d9289b13c6e82563fa49165b4458f67982d8f080c29d9
+    digest: 2d8801eeecdbe07c101ee6f1c2b4dd9d77b7feb27c110499dcce2aa7b6d6fddc
     icon: icons/oci-capi-logo.svg
     kubeVersion: '>= 1.30.0 < 1.32.0'
     name: oci-capi
@@ -3339,10 +3490,26 @@ entries:
     version: 0.15.0
   oci-ccm:
   - apiVersion: v1
-    appVersion: 1.30.0
-    created: "2026-08-12T10:12:25.157310753Z"
+    appVersion: 1.35.0
+    created: "2026-10-05T14:51:48.38931128Z"
     description: Oracle Cloud Infrastructure (OCI) cloud controller manager
-    digest: 9dd13d3a8cd03cfd7ba40a5a883039b52afaf8c56d7358ce788cb609540f4f55
+    digest: 9911dd602b0e76329fc18b3adcaa2d7d451ecb65eef28269f0e3c3e189d502fb
+    icon: icons/oracle.png
+    kubeVersion: '>= 1.30.0 < 1.36.0'
+    maintainers:
+    - email: thomas.tanaka@oracle.com
+      name: Thomas Tanaka
+    - email: shih-chang.chen@oracle.com
+      name: Shih-Chang Chen
+    name: oci-ccm
+    urls:
+    - oci-ccm-1.35.0.tgz
+    version: 1.35.0
+  - apiVersion: v1
+    appVersion: 1.30.0
+    created: "2026-10-05T14:51:48.38876405Z"
+    description: Oracle Cloud Infrastructure (OCI) cloud controller manager
+    digest: 1c8ccb390be065dbc6028fb455d5e7515d62f2e05aca88d6ec8c68a77546a3c7
     icon: icons/oracle.png
     kubeVersion: '>= 1.30.0 < 1.34.0'
     maintainers:
@@ -3356,9 +3523,9 @@ entries:
     version: 1.30.0
   - apiVersion: v1
     appVersion: 1.28.0
-    created: "2026-08-12T10:12:25.156882309Z"
+    created: "2026-10-05T14:51:48.388409608Z"
     description: Oracle Cloud Infrastructure (OCI) cloud controller manager
-    digest: 85319e4a2b89b3b9a7bdd1ab7eddc8fe4eae9bf83a71b19d478a452c370cca15
+    digest: 03221464fea82d0168143318cd85336d40edb2007252aec9e54fb1ea6961c549
     icon: icons/oracle.png
     kubeVersion: <= 1.31.0
     maintainers:
@@ -3372,9 +3539,9 @@ entries:
     version: 1.28.0
   - apiVersion: v1
     appVersion: 1.27.2
-    created: "2026-08-12T10:12:25.156460549Z"
+    created: "2026-10-05T14:51:48.388043674Z"
     description: Oracle Cloud Infrastructure (OCI) cloud controller manager
-    digest: fdcfda7b3d7d39875abbced4df1cb7dbc3433a54152b3ee563176131a2c11062
+    digest: 150a2b95e2415b8b20fc8217160d24eff3d4a097160d395427166fd717127672
     icon: icons/oracle.png
     kubeVersion: <= 1.31.0
     maintainers:
@@ -3389,9 +3556,9 @@ entries:
   ocne-catalog:
   - apiVersion: v2
     appVersion: 2.0.0
-    created: "2026-08-12T10:12:25.157676677Z"
+    created: "2026-10-05T14:51:48.389687363Z"
     description: The Oracle Cloud Native Environment Application Catalog
-    digest: ec6c5163e1aa832778b7988de67002d70b56ab678758cc7b6bcd347b43fedd02
+    digest: 5e5c82c0bf6125577bd361f07d7586b8d4acfeaf59b4e71857401ae36cd38b55
     icon: icons/oracle.png
     kubeVersion: '>= 1.0.0'
     name: ocne-catalog
@@ -3402,10 +3569,10 @@ entries:
   ocne-ha-monitor:
   - apiVersion: v2
     appVersion: 2.0.0
-    created: "2026-08-12T10:12:25.158042482Z"
+    created: "2026-10-05T14:51:48.390122779Z"
     description: Watches changes to control plane nodes and configures keepalived
       and nginx for high-availability configurations accordingly
-    digest: 80b640e923458c31e1c6c4da4e712b4f70ebce1bd01b9fc8f0b629b17df8aeb0
+    digest: 0cbd72d7d6570c7103522747e2acf0c7c786aeb1e0dc60519fbfa2c63a065d3d
     icon: icons/oracle.png
     name: ocne-ha-monitor
     type: application
@@ -3415,11 +3582,11 @@ entries:
   olvm-capi:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-08-12T10:12:25.158794719Z"
+    created: "2026-10-05T14:51:48.390845441Z"
     description: Helm chart for Cluster API Provider OLVM
-    digest: 1c9d6d128561c68e92b82eff2b2b0424737a71c820573370d01ce62828acdaa6
+    digest: 82305e9e48f2224df92dfd55f6aa69c07842bf09ca130b19a38d0ea82f7b5111
     icon: icons/oracle.png
-    kubeVersion: '>= 1.30.0 < 1.34.0'
+    kubeVersion: '>= 1.30.0 < 1.36.0'
     name: olvm-capi
     type: application
     urls:
@@ -3428,12 +3595,12 @@ entries:
   opensearch:
   - apiVersion: v2
     appVersion: 2.15.0
-    created: "2026-08-12T10:12:25.160279407Z"
+    created: "2026-10-05T14:51:48.391813589Z"
     description: A Helm chart for OpenSearch
-    digest: ee593122ab6f713532467591d202ba2705df87852080351e1dd3706981f75b0b
+    digest: bab3387ca935f8ac225500aad39be3f90c1ad00fd669aaefc2fae0e5d89a885f
     home: https://opensearch.org
     icon: icons/opensearch_logo_default.svg
-    kubeVersion: '>= 1.26.0 < 1.34.0'
+    kubeVersion: '>= 1.26.0 < 1.36.0'
     maintainers:
     - name: DandyDeveloper
     - name: bbarani
@@ -3452,11 +3619,11 @@ entries:
   opensearch-dashboards:
   - apiVersion: v2
     appVersion: 2.15.0
-    created: "2026-08-12T10:12:25.161995854Z"
+    created: "2026-10-05T14:51:48.392467358Z"
     description: A Helm chart for OpenSearch Dashboards
-    digest: 65e2eb4118bfaee5de75c1e4b163a043ed287dde487ead9f891b1b64bfd576c6
+    digest: 811a806625bff9b89c43dba021d9b20be72dbe2c51df85981921890bf064a821
     icon: icons/opensearch_logo_default.svg
-    kubeVersion: '>= 1.26.0 < 1.34.0'
+    kubeVersion: '>= 1.26.0 < 1.36.0'
     name: opensearch-dashboards
     type: application
     urls:
@@ -3465,9 +3632,9 @@ entries:
   ovirt-csi-driver:
   - apiVersion: v2
     appVersion: 4.21.1
-    created: "2026-08-12T10:12:25.164183284Z"
+    created: "2026-10-05T14:51:48.396096146Z"
     description: Implementation of a CSI driver for oVirt.
-    digest: 7b9e33feb54a820f1b8e9e7e1f56e3df63abb786d4b68e64b38955630ac5f52f
+    digest: 5dd6a7771c0817e796ff76c2ccd6353b8c91bc301ecb0ae1616728929279e469
     icon: icons/kubernetes-logo.svg
     kubeVersion: '>= 1.30.0 < 1.36.0'
     name: ovirt-csi-driver
@@ -3477,9 +3644,9 @@ entries:
     version: 4.21.1
   - apiVersion: v2
     appVersion: 4.21.0
-    created: "2026-08-12T10:12:25.163498936Z"
+    created: "2026-10-05T14:51:48.395163957Z"
     description: Implementation of a CSI driver for oVirt.
-    digest: 27b923a5892c2ba425ec71b6fac829ff5af30287671e13d61aa6a7df85138ab4
+    digest: e598880a74d47d3bc8c03a702c8752229fea49e1bf78462c5f7aece4dbf0fedb
     icon: icons/kubernetes-logo.svg
     kubeVersion: '>= 1.30.0 < 1.34.0'
     name: ovirt-csi-driver
@@ -3489,9 +3656,9 @@ entries:
     version: 4.21.0
   - apiVersion: v2
     appVersion: 4.20.0
-    created: "2026-08-12T10:12:25.162811401Z"
+    created: "2026-10-05T14:51:48.394351515Z"
     description: Implementation of a CSI driver for oVirt.
-    digest: e437d9b36738be908d4a7b537300838cb21973bdf4d97994ef0ae4f52fdafe07
+    digest: c5f860247311cc40ef61efac1c6fc52d580e68d59ca41408e5a4dbe03f0e980a
     icon: icons/kubernetes-logo.svg
     kubeVersion: '>= 1.30.0 < 1.33.0'
     name: ovirt-csi-driver
@@ -3502,12 +3669,12 @@ entries:
   prometheus:
   - apiVersion: v2
     appVersion: 2.31.1
-    created: "2026-08-12T10:12:25.167682806Z"
+    created: "2026-10-05T14:51:48.399329122Z"
     description: Prometheus is a monitoring system and time series database.
-    digest: 59a9da3e403448115cf4b983d18514003a8887f247f8b2b012ff163cf3c87e34
+    digest: 7513a6768350f99b719cda83cf0cdc719d6555f6237625f04394a97e18d98bdd
     home: https://prometheus.io/
     icon: icons/prometheus-logo.svg
-    kubeVersion: '>= 1.26.0 < 1.34.0'
+    kubeVersion: '>= 1.26.0 < 1.36.0'
     maintainers:
     - email: murali.annamneni@oracle.com
       name: Murali Annamneni
@@ -3521,9 +3688,9 @@ entries:
   prometheus-adapter:
   - apiVersion: v1
     appVersion: 0.12.0
-    created: "2026-08-12T10:12:25.169327267Z"
+    created: "2026-10-05T14:51:48.401474543Z"
     description: A Helm chart for k8s prometheus adapter
-    digest: 762669703872329540c1d5c3bbc3b97a5debe0e2b5878217f19f7c78b903d567
+    digest: 47813f926d1111cb304d3ecdc2f4cdf0e44f6fb97ad70ed0ab10ff7ee7b259e1
     home: https://github.com/kubernetes-sigs/prometheus-adapter
     icon: icons/prometheus-logo.svg
     keywords:
@@ -3531,7 +3698,7 @@ entries:
     - metrics
     - prometheus
     - adapter
-    kubeVersion: '>= 1.26.0 < 1.34.0'
+    kubeVersion: '>= 1.26.0 < 1.36.0'
     maintainers:
     - email: mattias.gees@jetstack.io
       name: mattiasgees
@@ -3550,9 +3717,9 @@ entries:
     version: 0.12.0
   - apiVersion: v1
     appVersion: 0.10.0
-    created: "2026-08-12T10:12:25.168465863Z"
+    created: "2026-10-05T14:51:48.400080698Z"
     description: A Helm chart for k8s prometheus adapter
-    digest: b5386b2a7ddb55856d1eed2409d89d9db4d8277e45c9df62e4619acf6a5efacf
+    digest: 9900f679c4bf2b8da775192b7a91e93b3f7ff63bb3148734cd1dcf0eca7920dd
     home: https://github.com/kubernetes-sigs/prometheus-adapter
     icon: icons/prometheus-logo.svg
     keywords:
@@ -3582,9 +3749,9 @@ entries:
           url: https://github.com/prometheus-community/helm-charts
     apiVersion: v2
     appVersion: 1.12.1
-    created: "2026-08-12T10:12:25.173280329Z"
+    created: "2026-10-05T14:51:48.40403902Z"
     description: A Helm chart for prometheus node-exporter
-    digest: 9622335439d49b8e0711e56509f69d4f62b4bd5ead1c63f072ec49574cb74aa1
+    digest: 5e5d662cd6b994221b1ee88fd680dfdcb2aae251f4ec6b8070d918ab6987eac8
     home: https://github.com/prometheus/node_exporter/
     icon: icons/prometheus-logo.svg
     keywords:
@@ -3616,9 +3783,9 @@ entries:
           url: https://github.com/prometheus-community/helm-charts
     apiVersion: v2
     appVersion: 1.10.2
-    created: "2026-08-12T10:12:25.171618375Z"
+    created: "2026-10-05T14:51:48.402788757Z"
     description: A Helm chart for prometheus node-exporter
-    digest: 734f46293b54fe63153c6ed68d044b353587a49b7f99d1e1942cdec8a54fa32e
+    digest: 9e840fdff82b3bd5965ce1c6be955ab8e1edef3b502fbe3fa8a6adc667ed58d0
     home: https://github.com/prometheus/node_exporter/
     icon: icons/prometheus-logo.svg
     keywords:
@@ -3650,9 +3817,9 @@ entries:
           url: https://github.com/prometheus-community/helm-charts
     apiVersion: v2
     appVersion: 1.9.1
-    created: "2026-08-12T10:12:25.176280102Z"
+    created: "2026-10-05T14:51:48.407241368Z"
     description: A Helm chart for prometheus node-exporter
-    digest: b8e2cf2f3e6be72a1a953f5e8aab4bd30ae4f54e4f91459a0977ebb5e1c8a038
+    digest: 546e8e85bb0a0a3eb8161793e95d5282213042e1ff26f9da1ee661b806dce93e
     home: https://github.com/prometheus/node_exporter/
     icon: icons/prometheus-logo.svg
     keywords:
@@ -3684,9 +3851,9 @@ entries:
           url: https://github.com/prometheus-community/helm-charts
     apiVersion: v2
     appVersion: 1.6.1
-    created: "2026-08-12T10:12:25.174651621Z"
+    created: "2026-10-05T14:51:48.405847392Z"
     description: A Helm chart for prometheus node-exporter
-    digest: cc7227e2e61bf82b0bb53c0c0001ac6a1d75cf6c73865000685dcb9d30aba47d
+    digest: dd5187ae0b99952c298820e4b798868e6792f89dd4754242508348f03917e088
     home: https://github.com/prometheus/node_exporter/
     icon: icons/prometheus-logo.svg
     keywords:
@@ -3710,8 +3877,30 @@ entries:
     version: 1.6.1
   rook:
   - apiVersion: v2
+    appVersion: 1.19.7
+    created: "2026-10-05T14:51:48.491866691Z"
+    dependencies:
+    - name: library
+      repository: file://./charts/library
+      version: 0.0.1
+    - alias: ceph-csi-operator
+      condition: csi.rookUseCsiOperator
+      name: ceph-csi-operator
+      repository: file://../ceph-csi-operator-0.6.0
+      version: 0.6.0
+    description: File, Block, and Object Storage Services for your Cloud-Native Environment
+    digest: 14e21b4ca8b077dbe9881a8d6fa9acfda47c296519f611b03a3e5addaa5cec91
+    icon: icons/rook-logo.svg
+    kubeVersion: '>= 1.31.0 < 1.36.0'
+    name: rook
+    sources:
+    - https://github.com/rook/rook
+    urls:
+    - rook-1.19.7.tgz
+    version: 1.19.7
+  - apiVersion: v2
     appVersion: 1.18.0
-    created: "2026-08-12T10:12:25.249195705Z"
+    created: "2026-10-05T14:51:48.467820105Z"
     dependencies:
     - name: library
       repository: file://./charts/library
@@ -3722,7 +3911,7 @@ entries:
       repository: file://./charts/ceph-csi-operator
       version: 0.4.0
     description: File, Block, and Object Storage Services for your Cloud-Native Environment
-    digest: 8e703c8ac8576396cda6d99854a1c970bdafe21e30e3c28e6dd7ca3c1f307984
+    digest: 9266abe23de0d2ec23710be8a3fd6817c488be2c2d731da4cb25fe318a28e51f
     icon: icons/rook-logo.svg
     kubeVersion: '>= 1.29.0 < 1.34.0'
     name: rook
@@ -3733,13 +3922,13 @@ entries:
     version: 1.18.0
   - apiVersion: v2
     appVersion: 1.17.7
-    created: "2026-08-12T10:12:25.227226473Z"
+    created: "2026-10-05T14:51:48.451524378Z"
     dependencies:
     - name: library
       repository: file://./charts/library
       version: 0.0.1
     description: File, Block, and Object Storage Services for your Cloud-Native Environment
-    digest: ca528225af044623831a0f76ee2089fafb8b58fbba2cc2ac874e57974502b632
+    digest: 3ad80b84edb8d01536e5116be3b42d7b237f6cfdc25c24ffe442d50f8317148d
     icon: icons/rook-logo.svg
     kubeVersion: '>= 1.28.0 < 1.34.0'
     name: rook
@@ -3750,13 +3939,13 @@ entries:
     version: 1.17.7
   - apiVersion: v2
     appVersion: 1.16.6
-    created: "2026-08-12T10:12:25.223126372Z"
+    created: "2026-10-05T14:51:48.446995884Z"
     dependencies:
     - name: library
       repository: file://./charts/library
       version: 0.0.1
     description: File, Block, and Object Storage Services for your Cloud-Native Environment
-    digest: ddb19b93527d719523339c9102fbea623f7a81d03e0d30873906a809b83ef7e1
+    digest: 9235ea0402190b8675681a7f8601b0c8ef1837c801ed73695c40331f6dacc531
     icon: icons/rook-logo.svg
     kubeVersion: '>= 1.27.0 < 1.33.0'
     name: rook
@@ -3767,13 +3956,13 @@ entries:
     version: 1.16.6
   - apiVersion: v2
     appVersion: 1.15.9
-    created: "2026-08-12T10:12:25.215599189Z"
+    created: "2026-10-05T14:51:48.443713464Z"
     dependencies:
     - name: library
       repository: file://./charts/library
       version: 0.0.1
     description: File, Block, and Object Storage Services for your Cloud-Native Environment
-    digest: ae1c13ae9f7e57b27acd3dc949942dad78a5fa07d60b55d49dbdbbb6b1f8172f
+    digest: c8207a9701ba6d692b7483ddaffd4e8da503c2017a98746eb053ef8f2b533e2e
     icon: icons/rook-logo.svg
     kubeVersion: '>= 1.26.0 < 1.33.0'
     name: rook
@@ -3784,13 +3973,13 @@ entries:
     version: 1.15.9
   - apiVersion: v2
     appVersion: 1.14.12
-    created: "2026-08-12T10:12:25.210891153Z"
+    created: "2026-10-05T14:51:48.438967607Z"
     dependencies:
     - name: library
       repository: file://./charts/library
       version: 0.0.1
     description: File, Block, and Object Storage Services for your Cloud-Native Environment
-    digest: 09cde025441e7ea7b1d81fa88b20dee872a661935b7266487769bfb2c2162eb3
+    digest: 050ec4c7f1a8f81a456cc33e9409a0901a7332b427b6adbb83edafc643154349
     icon: icons/rook-logo.svg
     kubeVersion: '>= 1.26.0 < 1.33.0'
     name: rook
@@ -3801,13 +3990,13 @@ entries:
     version: 1.14.12
   - apiVersion: v2
     appVersion: 1.13.10
-    created: "2026-08-12T10:12:25.206433534Z"
+    created: "2026-10-05T14:51:48.435010267Z"
     dependencies:
     - name: library
       repository: file://./charts/library
       version: 0.0.1
     description: File, Block, and Object Storage Services for your Cloud-Native Environment
-    digest: 3b35c7054046b2c82c3df45f31bb3764c7170051549677e949bba4e622397644
+    digest: ef5cdc979337e2bd200909bbe502a6da74b8b2fbb95628edb6b0b038fd8b3609
     icon: icons/rook-logo.svg
     kubeVersion: '>= 1.26.0 < 1.33.0'
     name: rook
@@ -3818,13 +4007,13 @@ entries:
     version: 1.13.10
   - apiVersion: v2
     appVersion: 1.12.3
-    created: "2026-08-12T10:12:25.20317496Z"
+    created: "2026-10-05T14:51:48.43176059Z"
     dependencies:
     - name: library
       repository: file://./charts/library
       version: 0.0.1
     description: File, Block, and Object Storage Services for your Cloud-Native Environment
-    digest: 3023fcab53d4fbb60dafa15c8745c018d82888fefea7b90a0f0e28abef0f25a6
+    digest: d2dd26bee129e5c4344ac35e15c841a253aac5e20eea52ace19ca7217bb3637c
     icon: icons/rook-logo.svg
     kubeVersion: '>= 1.26.0 < 1.33.0'
     name: rook
@@ -3835,13 +4024,13 @@ entries:
     version: 1.12.3
   - apiVersion: v2
     appVersion: 1.11.6
-    created: "2026-08-12T10:12:25.194028874Z"
+    created: "2026-10-05T14:51:48.421736336Z"
     dependencies:
     - name: library
       repository: file://./charts/library
       version: 0.0.1
     description: File, Block, and Object Storage Services for your Cloud-Native Environment
-    digest: a3008bd2da9dcc29034c219b049ee713961da236447746aeafac75f6581b89b7
+    digest: f927a0d9e75c72207e9034c2e3bffd2217384dca578eb37fc98153ad498bd708
     icon: icons/rook-logo.svg
     kubeVersion: <= 1.29.0
     name: rook
@@ -3852,13 +4041,13 @@ entries:
     version: 1.11.6
   - apiVersion: v2
     appVersion: 1.10.9
-    created: "2026-08-12T10:12:25.188324889Z"
+    created: "2026-10-05T14:51:48.417600597Z"
     dependencies:
     - name: library
       repository: file://./charts/library
       version: 0.0.1
     description: File, Block, and Object Storage Services for your Cloud-Native Environment
-    digest: 6f1d199e17cb5bf21dd67a83fc3b23246b33e154b04763f2b2a486a042b90bdd
+    digest: 423a6afbbbafa7009745cacf3b10cfe9d364e5240a4d0f7eb69431db00d42b4f
     icon: icons/rook-logo.svg
     kubeVersion: <= 1.31.0
     name: rook
@@ -3869,10 +4058,26 @@ entries:
     version: 1.10.9
   tigera-operator:
   - apiVersion: v2
-    appVersion: 1.38.1
-    created: "2026-08-12T10:12:25.274319784Z"
+    appVersion: 1.42.3
+    created: "2026-10-05T14:51:48.534030319Z"
     description: Installs the Tigera operator for Calico
-    digest: 1e411c04872acd3c367922a95d634bf997bec6bd460093d0d572a4cadeb558fe
+    digest: bd35d48f6e02a161d330c39241a59e4a5abf06a2c824d7d524ca3b6aa2966246
+    home: https://docs.tigera.io/calico
+    icon: icons/calico-logo.png
+    kubeVersion: '>= 1.30.0 < 1.36.0'
+    name: tigera-operator
+    sources:
+    - https://github.com/projectcalico/calico/tree/master/charts/tigera-operator
+    - https://github.com/tigera/operator
+    - https://github.com/projectcalico/calico
+    urls:
+    - tigera-operator-1.42.3.tgz
+    version: 1.42.3
+  - apiVersion: v2
+    appVersion: 1.38.1
+    created: "2026-10-05T14:51:48.523520523Z"
+    description: Installs the Tigera operator for Calico
+    digest: dd4e57ebf1f9cdb7382a2b1f7413346de896e1b89ecff329ab9d0148d7e0fb08
     home: https://projectcalico.docs.tigera.io/about/about-calico
     icon: icons/calico-logo.png
     kubeVersion: '>= 1.30.0 < 1.34.0'
@@ -3886,9 +4091,9 @@ entries:
     version: 1.38.1
   - apiVersion: v2
     appVersion: 1.32.12
-    created: "2026-08-12T10:12:25.260704646Z"
+    created: "2026-10-05T14:51:48.50408581Z"
     description: Installs the Tigera operator for Calico
-    digest: dc7f00ec08bf9f1095f838d9deadb59abf3072f708ec7e30be056460ad53a9b1
+    digest: 47b7ad5953d456c0b7e5df0ee27a9eeae0aeab214cb6330d402600f5d95552f7
     home: https://projectcalico.docs.tigera.io/about/about-calico
     icon: icons/calico-logo.png
     kubeVersion: '>= 1.28.0 < 1.33.0'
@@ -3902,9 +4107,9 @@ entries:
     version: 1.32.12
   - apiVersion: v2
     appVersion: 1.32.4
-    created: "2026-08-12T10:12:25.266922065Z"
+    created: "2026-10-05T14:51:48.515807224Z"
     description: Installs the Tigera operator for Calico
-    digest: 5d01b708863d6e51b4ad61b64e6aa45b335aed17bffedc352c21bd2bce84fb4f
+    digest: 555777551f651b9cd58232fb66b9797ffc7636444a12b98b8481596d80b07314
     home: https://projectcalico.docs.tigera.io/about/about-calico
     icon: icons/calico-logo.png
     kubeVersion: '>= 1.28.0 < 1.33.0'
@@ -3918,9 +4123,9 @@ entries:
     version: 1.32.4
   - apiVersion: v2
     appVersion: 1.29.3
-    created: "2026-08-12T10:12:25.255020669Z"
+    created: "2026-10-05T14:51:48.495777192Z"
     description: Installs the Tigera operator for Calico
-    digest: 3c77a21cb387a220f4c84c20ba2df83531a5bcc7cfa6af8e07a6fe1290f53b7a
+    digest: 30b535f2499eb87d63935c3491db11351f6ca4395f20af0a76bf514edb6723b0
     home: https://projectcalico.docs.tigera.io/about/about-calico
     icon: icons/calico-logo.png
     kubeVersion: <= 1.31.0
@@ -3951,9 +4156,9 @@ entries:
           url: https://raw.githubusercontent.com/kubernetes-sigs/headlamp/screenshots/screenshots/terminal.png
     apiVersion: v2
     appVersion: 2.3.0
-    created: "2026-08-12T10:12:25.278098093Z"
+    created: "2026-10-05T14:51:48.536269038Z"
     description: Headlamp is an easy-to-use and extensible Kubernetes web UI.
-    digest: 414d3542f0aaafcab3c6a48f8b284ff8d5d98edf6aeb9a2922a3c7e0281f9a47
+    digest: c789d0ce58be1f30c104b6c1ff65f4defc88bf2d9e00c94751c103264a779f87
     home: https://headlamp.dev/
     icon: icons/oracle.png
     keywords:
@@ -3996,9 +4201,9 @@ entries:
           url: https://raw.githubusercontent.com/headlamp-k8s/headlamp/screenshots/screenshots/terminal.png
     apiVersion: v2
     appVersion: 2.2.0
-    created: "2026-08-12T10:12:25.276944204Z"
+    created: "2026-10-05T14:51:48.535418674Z"
     description: Headlamp is an easy-to-use and extensible Kubernetes web UI.
-    digest: a0d53382308ce1919aaa39d12203174657c6bc5581e57fe4bffa45a7d0a37271
+    digest: 06246a8822c9592351c548b56d5871334238d02f3c37a266b15741d05fc43565
     home: https://headlamp.dev/
     icon: icons/oracle.png
     keywords:
@@ -4041,9 +4246,9 @@ entries:
           url: https://raw.githubusercontent.com/headlamp-k8s/headlamp/screenshots/screenshots/terminal.png
     apiVersion: v2
     appVersion: 2.0.0
-    created: "2026-08-12T10:12:25.276096075Z"
+    created: "2026-10-05T14:51:48.53475761Z"
     description: Headlamp is an easy-to-use and extensible Kubernetes web UI.
-    digest: 020f5286c2d9a2fcda49b4eedf441e5adf72a3669e24f0dbae969ec7fb4792a4
+    digest: 61db053e23191be4e1451260974df5d170c9c8f83f4543f63a4f344b7b1f9e9c
     home: https://headlamp.dev/
     icon: icons/oracle.png
     keywords:
@@ -4068,4 +4273,4 @@ entries:
     urls:
     - ui-2.0.0.tgz
     version: 2.0.0
-generated: "2026-08-12T10:12:24.639084954Z"
+generated: "2026-10-05T14:51:47.863588407Z"
